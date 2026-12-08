@@ -59,4 +59,45 @@ abstract final class UpdateHighlight {
     }
     return BorderSide(color: borderColor(context));
   }
+
+  /// Destaque de retenção (“Continuar leitura” após ≥24 h sem abrir a NR).
+  static Color retentionBackgroundColor(
+    BuildContext context,
+    ColorScheme colorScheme,
+  ) =>
+      colorScheme.primaryContainer.withValues(alpha: 0.38);
+
+  static Color retentionBorderColor(
+    BuildContext context,
+    ColorScheme colorScheme,
+  ) =>
+      colorScheme.primary.withValues(alpha: 0.45);
+
+  static Widget retentionLeadingStripe({
+    required BuildContext context,
+    required bool visible,
+    required ColorScheme colorScheme,
+  }) {
+    if (!visible) return const SizedBox.shrink();
+
+    return Container(
+      width: 4,
+      margin: const EdgeInsets.only(right: AppSpacing.sm),
+      decoration: BoxDecoration(
+        color: colorScheme.primary,
+        borderRadius: BorderRadius.circular(AppRadius.full),
+      ),
+    );
+  }
+
+  static BorderSide retentionCardBorderSide({
+    required BuildContext context,
+    required bool active,
+    required ColorScheme colorScheme,
+  }) {
+    if (!active) {
+      return BorderSide(color: colorScheme.outline);
+    }
+    return BorderSide(color: retentionBorderColor(context, colorScheme));
+  }
 }

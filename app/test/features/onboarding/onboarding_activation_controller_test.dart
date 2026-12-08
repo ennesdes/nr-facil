@@ -18,6 +18,9 @@ class _FakeContentService implements ContentService {
   int get downloadedNrCount => 0;
 
   @override
+  bool get hasManifest => manifest.value?.nrs.isNotEmpty ?? false;
+
+  @override
   noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
 }
 

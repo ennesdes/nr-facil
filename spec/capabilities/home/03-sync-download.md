@@ -9,7 +9,7 @@
 | Primeiro uso / manifest novo | Sync incremental por hash |
 | Download por NR | Baixa `.md`, assets, índices para cache local |
 | Offline | Listas usam cache; mensagens compreensíveis se faltar arquivo |
-| Card “Normas para revisar” (home) | Toque abre sheet de diff; “Ocultar aviso” só dispensa o card (`pendingUpdatesCardDismissedSnapshot`) — **não** conclui revisão |
+| Card “Normas para revisar” (home) | Subtítulo com contagem (`1 norma` / `N normas`); toque abre sheet de diff; chevron de affordance; “Ocultar aviso” só dispensa o card (`pendingUpdatesCardDismissedSnapshot`) — **não** conclui revisão |
 
 ## Verificar atualizações
 
