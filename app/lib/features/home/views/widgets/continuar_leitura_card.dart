@@ -12,6 +12,7 @@ class ContinuarLeituraCard extends StatelessWidget {
   final String? sectionLabel;
   final int? progressPercent;
   final bool hasUpdate;
+  final bool highlightRetention;
   final VoidCallback onTap;
 
   const ContinuarLeituraCard({
@@ -20,6 +21,7 @@ class ContinuarLeituraCard extends StatelessWidget {
     this.sectionLabel,
     this.progressPercent,
     this.hasUpdate = false,
+    this.highlightRetention = false,
     super.key,
   });
 
@@ -29,6 +31,7 @@ class ContinuarLeituraCard extends StatelessWidget {
     final colorScheme = theme.colorScheme;
     final displayTitle = formatNrTitleForDisplay(nrEntry.title);
     final clampedProgress = progressPercent?.clamp(0, 100);
+    final retentionActive = highlightRetention && !hasUpdate;
 
     return Card(
       margin: const EdgeInsets.fromLTRB(
@@ -39,13 +42,23 @@ class ContinuarLeituraCard extends StatelessWidget {
       ),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadius.md),
-        side: UpdateHighlight.cardBorderSide(
-          context: context,
-          active: hasUpdate,
-          colorScheme: colorScheme,
-        ),
+        side: hasUpdate
+            ? UpdateHighlight.cardBorderSide(
+                context: context,
+                active: true,
+                colorScheme: colorScheme,
+              )
+            : UpdateHighlight.retentionCardBorderSide(
+                context: context,
+                active: retentionActive,
+                colorScheme: colorScheme,
+              ),
       ),
-      color: hasUpdate ? UpdateHighlight.backgroundColor(context) : null,
+      color: hasUpdate
+          ? UpdateHighlight.backgroundColor(context)
+          : retentionActive
+          ? UpdateHighlight.retentionBackgroundColor(context, colorScheme)
+          : null,
       child: InkWell(
         borderRadius: BorderRadius.circular(AppRadius.md),
         onTap: onTap,
@@ -56,10 +69,17 @@ class ContinuarLeituraCard extends StatelessWidget {
           ),
           child: Row(
             children: [
-              UpdateHighlight.leadingStripe(
-                context: context,
-                visible: hasUpdate,
-              ),
+              if (hasUpdate)
+                UpdateHighlight.leadingStripe(
+                  context: context,
+                  visible: true,
+                )
+              else
+                UpdateHighlight.retentionLeadingStripe(
+                  context: context,
+                  visible: retentionActive,
+                  colorScheme: colorScheme,
+                ),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

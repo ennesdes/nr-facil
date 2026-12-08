@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:nrfacil/core/services/content_service.dart';
+import 'package:nrfacil/features/home/utils/continue_reading_highlight.dart';
 import 'package:nrfacil/features/home/views/widgets/continuar_leitura_card.dart';
 import 'package:nrfacil/features/reader/utils/reader_navigation.dart';
 import 'package:nrfacil/core/services/analytics_service.dart';
@@ -27,12 +28,19 @@ class ContinuarLeituraSection extends StatelessWidget {
         lastOpenedNrId,
       );
       final progress = contentService.getReadingProgressPercent(lastOpenedNrId);
+      final historyEntry = contentService.getReadingHistoryEntry(lastOpenedNrId);
+      final highlightRetention = historyEntry != null &&
+          shouldHighlightContinueReading(
+            lastAccessedAt: historyEntry.lastAccessedAt,
+            now: DateTime.now(),
+          );
 
       return ContinuarLeituraCard(
         nrEntry: entry,
         sectionLabel: positionLabel,
         progressPercent: progress,
         hasUpdate: contentService.hasUpdate(lastOpenedNrId),
+        highlightRetention: highlightRetention,
         onTap: () {
           ReaderNavigation.open(
             nrId: lastOpenedNrId,

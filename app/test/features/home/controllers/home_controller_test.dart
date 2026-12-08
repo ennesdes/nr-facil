@@ -63,6 +63,9 @@ class FakeContentService implements ContentService {
   @override
   Future<void> onInit() async {}
 
+  @override
+  bool get hasManifest => manifest.value?.nrs.isNotEmpty ?? false;
+
   // Não implementar os outros métodos — esse é um fake mínimo
   @override
   noSuchMethod(Invocation invocation) {

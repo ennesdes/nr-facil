@@ -8,6 +8,7 @@ import 'package:nrfacil/core/services/content_service.dart';
 import 'package:nrfacil/core/theme/app_spacing.dart';
 import 'package:nrfacil/core/widgets/nr_badge.dart';
 import 'package:nrfacil/core/widgets/update_highlight.dart';
+import 'package:nrfacil/features/home/utils/pending_updates_card_copy.dart';
 import 'package:nrfacil/features/updates/views/widgets/updates_bottom_sheet.dart';
 
 /// Card compacto de atualizações pendentes na home (acima de Continuar leitura).
@@ -26,7 +27,9 @@ class PendingUpdatesSection extends StatelessWidget {
       final entries = contentService.updatedNrs;
       if (entries.isEmpty) return const SizedBox.shrink();
 
+      final pendingCount = entries.length;
       final nrLabels = entries.map((entry) => entry.nrLabel).join(', ');
+      final countLabel = pendingUpdatesHomeCountLabel(pendingCount);
       final theme = Theme.of(context);
       final colorScheme = theme.colorScheme;
 
@@ -61,7 +64,7 @@ class PendingUpdatesSection extends StatelessWidget {
                     onTap: () {
                       unawaited(
                         AnalyticsService.maybe?.logUpdatesCardTapped(
-                          entries.length,
+                          pendingCount,
                         ),
                       );
                       UpdatesBottomSheet.showAllPending(context);
@@ -103,6 +106,13 @@ class PendingUpdatesSection extends StatelessWidget {
                               ),
                               const SizedBox(height: AppSpacing.xs),
                               Text(
+                                countLabel,
+                                style: theme.textTheme.bodySmall?.copyWith(
+                                  color: colorScheme.onSurfaceVariant,
+                                ),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
                                 nrLabels,
                                 style: theme.textTheme.titleSmall?.copyWith(
                                   color: colorScheme.onSurface,
@@ -116,6 +126,10 @@ class PendingUpdatesSection extends StatelessWidget {
                       ],
                     ),
                   ),
+                ),
+                Icon(
+                  Icons.chevron_right,
+                  color: colorScheme.onSurfaceVariant,
                 ),
                 Semantics(
                   identifier: HomeSemanticsIds.pendingUpdatesCardDismiss,
