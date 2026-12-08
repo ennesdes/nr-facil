@@ -2,7 +2,7 @@
 
 **SSOT:** [`../../../../spec/capabilities/home/README.md`](../../../../spec/capabilities/home/README.md)
 
-Shell com bottom nav (Normas, Favoritos, Buscar, Checklist), sino, continuar leitura.
+Shell com bottom nav (Normas, Favoritos, Buscar, Checklist), sino, continuar leitura, onboarding de ativação.
 
 | Área | Arquivos |
 |------|----------|

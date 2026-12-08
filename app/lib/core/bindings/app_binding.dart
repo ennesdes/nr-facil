@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import '../../features/ads/services/ads_service.dart';
 import '../../features/home/controllers/home_controller.dart';
 import '../../features/home/controllers/normas_controller.dart';
+import '../../features/onboarding/controllers/onboarding_activation_controller.dart';
 import '../../features/search/controllers/search_screen_controller.dart';
 import '../controllers/theme_controller.dart';
 import '../services/analytics_service.dart';
@@ -81,6 +82,14 @@ class AppBinding extends Bindings {
 
     Get.put<NormasController>(
       NormasController(contentService: Get.find()),
+      permanent: true,
+    );
+
+    Get.put<OnboardingActivationController>(
+      OnboardingActivationController(
+        contentService: Get.find(),
+        storageService: Get.find(),
+      ),
       permanent: true,
     );
   }

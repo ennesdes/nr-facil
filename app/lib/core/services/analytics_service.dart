@@ -27,6 +27,9 @@ class AnalyticsService extends GetxService {
   static const screenSettings = 'settings';
   static const screenCompanyProfile = 'company_profile';
   static const screenRevokedNr = 'revoked_nr';
+  static const screenOnboardingWelcome = 'onboarding_welcome';
+  static const screenOnboardingSegment = 'onboarding_segment';
+  static const screenOnboardingDownloads = 'onboarding_downloads';
 
   static const eventOpenNr = 'open_nr';
   static const eventSearch = 'search';
@@ -49,6 +52,13 @@ class AnalyticsService extends GetxService {
   static const eventReaderInDocSearch = 'reader_in_doc_search';
   static const eventSettingsChanged = 'settings_changed';
   static const eventAdImpression = 'ad_impression';
+  static const eventOnboardingComplete = 'onboarding_complete';
+  static const eventOnboardingSkipSegment = 'onboarding_skip_segment';
+  static const eventSearchEmptyDownloadCta = 'search_empty_download_cta';
+  static const eventFavoriteTooltipShown = 'favorite_tooltip_shown';
+  static const eventFavoriteTooltipDismiss = 'favorite_tooltip_dismiss';
+
+  static const paramDownloadsRequested = 'downloads_requested';
 
   static const paramAcknowledgeReason = 'reason';
 
@@ -108,6 +118,7 @@ class AnalyticsService extends GetxService {
   static const sourceChecklist = 'checklist';
   static const sourceRevogada = 'revogada';
   static const sourceContinuarLeitura = 'continuar_leitura';
+  static const sourceSearchEmptyCta = 'busca_empty_cta';
 
   /// Limite de valor de parâmetro do GA4.
   static const maxParamLength = 100;
@@ -230,6 +241,26 @@ class AnalyticsService extends GetxService {
     eventAdImpression,
     {paramAdFormat: adFormat},
   );
+
+  Future<void> logOnboardingComplete({
+    required String segmentoId,
+    required int downloadsRequested,
+  }) => sendEvent(eventOnboardingComplete, {
+    if (segmentoId.isNotEmpty) paramSegmentoId: segmentoId,
+    paramDownloadsRequested: downloadsRequested,
+  });
+
+  Future<void> logOnboardingSkipSegment() =>
+      sendEvent(eventOnboardingSkipSegment, const {});
+
+  Future<void> logSearchEmptyDownloadCta(String nrId) =>
+      sendEvent(eventSearchEmptyDownloadCta, {paramNrId: nrId});
+
+  Future<void> logFavoriteTooltipShown(String nrId) =>
+      sendEvent(eventFavoriteTooltipShown, {paramNrId: nrId});
+
+  Future<void> logFavoriteTooltipDismiss(String nrId) =>
+      sendEvent(eventFavoriteTooltipDismiss, {paramNrId: nrId});
 
   /// Slug de porte para GA4 (sem texto livre do formulário).
   @visibleForTesting

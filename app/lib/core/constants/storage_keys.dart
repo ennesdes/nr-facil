@@ -44,6 +44,11 @@ class StorageKeys {
   static const String pendingUpdatesCardDismissedSnapshot =
       '${_prefix}pending_updates_card_dismissed_snapshot';
 
+  // Onboarding / ativação
+  static const String hasSeenOnboarding = '${_prefix}has_seen_onboarding';
+  static const String hasSeenFavoriteTooltip =
+      '${_prefix}has_seen_favorite_tooltip';
+
   // Compliance
   static const String companyProfile = '${_prefix}company_profile';
   static String complianceItemChecked(String nrId, String itemNumber) =>

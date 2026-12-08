@@ -16,6 +16,7 @@
 
 | Estado | Comportamento |
 |--------|---------------|
-| Vazio | Orientar a baixar NRs ou ampliar termo |
+| Vazio (sem busca) | Se nenhuma NR baixada: CTA **Baixar** NR popular (`home/05-onboarding-activation.md`); senão orientar a digitar |
+| Vazio (após busca) | Ampliar termo |
 | Offline | Busca no cache local já sincronizado |
 | Erro | Mensagem via `user_messages` |
