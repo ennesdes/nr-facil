@@ -14,6 +14,9 @@ import 'package:nrfacil/core/services/compliance_service.dart';
 import 'package:nrfacil/features/compliance/views/company_profile_page.dart';
 import 'package:nrfacil/features/search/controllers/search_screen_controller.dart';
 import 'package:nrfacil/features/home/views/widgets/forced_update_dialog.dart';
+import 'package:nrfacil/features/onboarding/controllers/onboarding_activation_controller.dart';
+import 'package:nrfacil/features/onboarding/controllers/onboarding_controller.dart';
+import 'package:nrfacil/features/onboarding/views/onboarding_page.dart';
 
 /// Controller para HomePage — gerencia navegação entre abas.
 class HomeController extends GetxController {
@@ -31,6 +34,7 @@ class HomeController extends GetxController {
 
   Worker? _syncErrorWorker;
   var _initialTabApplied = false;
+  var _onboardingPresented = false;
 
   @override
   Future<void> onInit() async {
@@ -104,6 +108,7 @@ class HomeController extends GetxController {
     if (!ok) return;
 
     await _checkForcedUpdate();
+    await _maybeShowOnboarding();
 
     // Prefetch de favoritas só depois da UI estabilizar — boot leve na 1ª abertura.
     unawaited(
@@ -124,6 +129,22 @@ class HomeController extends GetxController {
   void onClose() {
     _syncErrorWorker?.dispose();
     super.onClose();
+  }
+
+  Future<void> _maybeShowOnboarding() async {
+    if (_onboardingPresented) return;
+    if (!contentService.hasManifest) return;
+
+    final storage = Get.find<StorageService>();
+    if (storage.read(StorageKeys.hasSeenOnboarding) == true) return;
+
+    _onboardingPresented = true;
+    OnboardingController.ensureRegistered();
+    await Get.to(() => const OnboardingPage());
+
+    if (Get.isRegistered<OnboardingActivationController>()) {
+      Get.find<OnboardingActivationController>().refreshFavoriteTooltip();
+    }
   }
 
   Future<void> _checkForcedUpdate() async {

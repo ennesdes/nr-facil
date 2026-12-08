@@ -22,6 +22,7 @@ Telas e eventos-chave de produto. O código fica em `app/lib/core/services/analy
 | `settings` | ícone de ajustes da `HomePage` |
 | `company_profile` | `HomeController._navigateToCompanyProfile`, `ChecklistPage.editProfile` |
 | `revoked_nr` | `NormasTab` / `FavoritosTab` ao abrir NR revogada |
+| `onboarding_welcome` / `onboarding_segment` / `onboarding_downloads` | passos do `OnboardingPage` |
 
 ## Eventos
 
@@ -47,6 +48,11 @@ Telas e eventos-chave de produto. O código fica em `app/lib/core/services/analy
 | `reader_in_doc_search` | `nr_id`, `result_count` (int) | `NRReaderController.searchInDocument` (sem texto da busca) |
 | `settings_changed` | `setting` (`theme`, `reader_font_size`), `value` (enum) | `ThemeController.setThemeMode`; tamanho de fonte no leitor |
 | `ad_impression` | `ad_format` (`banner`, `interstitial`) | banner carregado (`PersistentBannerAd`); interstitial exibido (`AdsService`) |
+| `onboarding_complete` | `segmento_id` (opcional, vazio se pulou), `downloads_requested` (int) | fim do onboarding (`OnboardingController`) |
+| `onboarding_skip_segment` | — | passo segmento pulado |
+| `search_empty_download_cta` | `nr_id` | toque no CTA da busca sem NRs baixadas |
+| `favorite_tooltip_shown` | `nr_id` | coachmark exibido na aba Normas |
+| `favorite_tooltip_dismiss` | `nr_id` | toque em **Entendi** |
 
 Valores de `porte`: `ate_10`, `11_50`, `51_100`, `101_500`, `above_500`, `unknown`.
 

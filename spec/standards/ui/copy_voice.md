@@ -46,3 +46,13 @@ Copy específico em `app/lib/features/compliance/compliance_copy.dart` — mante
 
 - Infinitivo curto: "Baixar", "Verificar atualizações", "Continuar leitura"
 - Confirmações destrutivas: verbo + objeto ("Remover favorito")
+
+## Onboarding (primeira sessão)
+
+| Contexto | Título | Corpo / CTA |
+|----------|--------|-------------|
+| Passo 1 | Normas no bolso, offline | Você pode baixar as NRs no aparelho e consultar sem internet. · **Próximo** |
+| Passo 2 | Qual é o seu foco? | Escolha um segmento para sugerirmos normas úteis. Pode mudar depois no Checklist. · **Pular** · **Próximo** |
+| Passo 3 | Baixar para começar | Marque as normas que quer salvar agora. Você pode baixar outras depois em Normas. · **Baixar e começar** · **Começar sem baixar** |
+| Busca sem download | Baixe uma norma para buscar | A busca funciona nas normas salvas no aparelho. · **Baixar NR-06** (ou label da NR popular) |
+| Coachmark favorito | Salve suas normas favoritas | Toque na estrela ao lado da norma para acessar mais rápido na aba Favoritos. · **Entendi** |

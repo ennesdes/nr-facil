@@ -21,6 +21,7 @@ class ReactiveNrListTile extends StatelessWidget {
   final ContentService contentService;
   final bool isRevoked;
   final bool hideStarButton;
+  final bool highlightFavoriteCoachmark;
   final VoidCallback onTap;
 
   const ReactiveNrListTile({
@@ -29,6 +30,7 @@ class ReactiveNrListTile extends StatelessWidget {
     required this.onTap,
     this.isRevoked = false,
     this.hideStarButton = false,
+    this.highlightFavoriteCoachmark = false,
     super.key,
   });
 
@@ -50,6 +52,7 @@ class ReactiveNrListTile extends StatelessWidget {
             isRevoked: isRevoked,
             showNotDownloaded: showNotDownloaded,
             hideStarButton: hideStarButton,
+            highlightFavoriteCoachmark: highlightFavoriteCoachmark,
             onTap: onTap,
             onToggleFavorite: () => TapDebouncer.run(
               'favorite:${nrEntry.id}',
@@ -74,6 +77,7 @@ class NrListTile extends StatelessWidget {
   final VoidCallback onToggleFavorite;
   final bool isRevoked;
   final bool hideStarButton;
+  final bool highlightFavoriteCoachmark;
 
   const NrListTile({
     required this.nrEntry,
@@ -84,6 +88,7 @@ class NrListTile extends StatelessWidget {
     required this.onToggleFavorite,
     this.isRevoked = false,
     this.hideStarButton = false,
+    this.highlightFavoriteCoachmark = false,
     super.key,
   });
 
@@ -103,7 +108,7 @@ class NrListTile extends StatelessWidget {
         : colorScheme.primary;
     final titleColor = colorScheme.onSurface;
 
-    return UpdateHighlight.listShell(
+    final listShell = UpdateHighlight.listShell(
       active: _showUpdateBadge,
       context: context,
       child: Material(
@@ -177,6 +182,16 @@ class NrListTile extends StatelessWidget {
           ),
         ),
       ),
+    );
+
+    if (!highlightFavoriteCoachmark) return listShell;
+
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        border: Border.all(color: colorScheme.primary, width: 2),
+        borderRadius: BorderRadius.circular(AppRadius.sm),
+      ),
+      child: listShell,
     );
   }
 }

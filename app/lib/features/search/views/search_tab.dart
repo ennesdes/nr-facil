@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:nrfacil/core/constants/e2e_semantics_ids.dart';
@@ -8,6 +10,11 @@ import 'package:nrfacil/features/reader/utils/reader_navigation.dart';
 import 'package:nrfacil/features/search/controllers/search_screen_controller.dart';
 import 'package:nrfacil/features/search/views/widgets/search_result_tile.dart';
 import 'package:nrfacil/core/services/analytics_service.dart';
+import 'package:nrfacil/core/services/content_service.dart';
+import 'package:nrfacil/core/widgets/app_filter_chip.dart';
+import 'package:nrfacil/core/widgets/app_snackbar.dart';
+import 'package:nrfacil/features/onboarding/controllers/onboarding_activation_controller.dart';
+import 'package:nrfacil/features/onboarding/onboarding_copy.dart';
 
 /// Aba de busca full-text — corpo sem Scaffold (embutida na HomePage).
 class SearchTab extends StatefulWidget {
@@ -39,6 +46,30 @@ class _SearchTabState extends State<SearchTab> {
   void dispose() {
     _focusNode.dispose();
     super.dispose();
+  }
+
+  Future<void> _downloadPopularNr(String nrId, String nrLabel) async {
+    unawaited(AnalyticsService.maybe?.logSearchEmptyDownloadCta(nrId));
+    final contentService = Get.find<ContentService>();
+    if (contentService.isNrFullyCached(nrId)) {
+      AppSnackbar.showInfo(
+        title: 'Já disponível offline',
+        message: '$nrLabel já está salva neste aparelho.',
+      );
+      return;
+    }
+    final ok = await contentService.downloadNrIfNeeded(nrId);
+    if (ok) {
+      AppSnackbar.showSuccess(
+        title: 'Download concluído',
+        message: '$nrLabel disponível offline.',
+      );
+      return;
+    }
+    final error = contentService.lastError.value;
+    if (error != null) {
+      AppSnackbar.showError(title: 'Download', message: error);
+    }
   }
 
   @override
@@ -81,6 +112,28 @@ class _SearchTabState extends State<SearchTab> {
             }
 
             if (!_controller.hasSearched.value) {
+              final contentService = Get.find<ContentService>();
+              contentService.manifest.value;
+              contentService.nrAssetVersions.length;
+              if (contentService.downloadedNrCount == 0) {
+                final activation = Get.find<OnboardingActivationController>();
+                final popular = activation.popularNrEntry;
+                final nrId = popular?.id ?? activation.popularNrId;
+                final nrLabel = popular?.nrLabel ?? 'NR-06';
+                return EmptyState(
+                  icon: Icons.cloud_download_outlined,
+                  title: OnboardingCopy.searchNoDownloadsTitle,
+                  body: OnboardingCopy.searchNoDownloadsBody,
+                  actions: [
+                    AppFilterChip(
+                      label: OnboardingCopy.searchDownloadCta(nrLabel),
+                      icon: Icons.download,
+                      emphasized: true,
+                      onTap: () => _downloadPopularNr(nrId, nrLabel),
+                    ),
+                  ],
+                );
+              }
               return const EmptyState(
                 icon: Icons.search,
                 title: 'Digite para buscar',

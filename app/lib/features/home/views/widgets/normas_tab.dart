@@ -17,6 +17,8 @@ import 'package:nrfacil/features/home/views/widgets/nr_list_tile.dart';
 import 'package:nrfacil/features/reader/utils/reader_navigation.dart';
 import 'package:nrfacil/features/reader/views/revoked_nr_page.dart';
 import 'package:nrfacil/core/services/analytics_service.dart';
+import 'package:nrfacil/features/onboarding/controllers/onboarding_activation_controller.dart';
+import 'package:nrfacil/features/onboarding/views/widgets/favorite_tooltip_banner.dart';
 
 /// Aba "Normas" — lista completa de NRs com busca e filtros.
 class NormasTab extends StatelessWidget {
@@ -26,8 +28,13 @@ class NormasTab extends StatelessWidget {
   Widget build(BuildContext context) {
     final contentService = Get.find<ContentService>();
     final normasController = Get.find<NormasController>();
+    final activation = Get.find<OnboardingActivationController>();
 
     return Obx(() {
+      activation.showFavoriteTooltip.value;
+      final coachmarkNrId = activation.showFavoriteTooltip.value
+          ? activation.favoriteCoachmarkNrId.value
+          : null;
       if (contentService.isManifestLoading) {
         return const NormasTabShimmer();
       }
@@ -80,6 +87,13 @@ class NormasTab extends StatelessWidget {
 
       return CustomScrollView(
         slivers: [
+          if (activation.showFavoriteTooltip.value)
+            SliverToBoxAdapter(
+              child: FavoriteTooltipBanner(
+                onDismiss: () =>
+                    unawaited(activation.dismissFavoriteTooltip()),
+              ),
+            ),
           const SliverToBoxAdapter(child: NormasListHeader()),
           const SliverToBoxAdapter(child: PendingUpdatesSection()),
           const SliverToBoxAdapter(child: ContinuarLeituraSection()),
@@ -93,6 +107,7 @@ class NormasTab extends StatelessWidget {
                   nrEntry: entry,
                   contentService: contentService,
                   isRevoked: entry.isRevoked,
+                  highlightFavoriteCoachmark: entry.id == coachmarkNrId,
                   onTap: () => _openNr(entry),
                 ),
               );
