@@ -160,6 +160,13 @@ class CompanyProfileController extends GetxController {
       profile.value = updatedProfile;
       isProfileSaved.value = true;
       AppLogger.info('CompanyProfile salvo com sucesso');
+      unawaited(
+        AnalyticsService.maybe?.logCompanyProfileSaved(
+          segmentoId: updatedProfile.segmentoId,
+          porteLabel: updatedProfile.porte,
+          riskFactorCount: updatedProfile.riskFactors.length,
+        ),
+      );
       _refreshAnalyticsUserProperties();
 
       // Fecha esta tela — quem a abriu (HomeController ou ChecklistPage)

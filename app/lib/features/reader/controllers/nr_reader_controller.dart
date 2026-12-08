@@ -10,6 +10,7 @@ import 'package:nrfacil/core/models/app_meta.dart';
 import 'package:nrfacil/core/models/manifest.dart';
 import 'package:nrfacil/core/models/nr_index.dart';
 import 'package:nrfacil/core/models/nr_structure.dart';
+import 'package:nrfacil/core/services/analytics_service.dart';
 import 'package:nrfacil/core/services/content_service.dart';
 import 'package:nrfacil/core/services/search_service.dart';
 import 'package:nrfacil/core/utils/app_logger.dart';
@@ -806,6 +807,7 @@ class NRReaderController extends GetxController {
     if (idx < 0 || idx >= kReaderFontSizes.length - 1) return;
     fontSize.value = kReaderFontSizes[idx + 1];
     _persistReaderPreferences();
+    _logReaderFontSizeAnalytics();
   }
 
   void decreaseFontSize() {
@@ -813,6 +815,16 @@ class NRReaderController extends GetxController {
     if (idx <= 0) return;
     fontSize.value = kReaderFontSizes[idx - 1];
     _persistReaderPreferences();
+    _logReaderFontSizeAnalytics();
+  }
+
+  void _logReaderFontSizeAnalytics() {
+    unawaited(
+      AnalyticsService.maybe?.logSettingsChanged(
+        setting: AnalyticsService.settingReaderFontSize,
+        value: AnalyticsService.readerFontSizeValue(fontSize.value),
+      ),
+    );
   }
 
   void toggleDarkMode() {
@@ -1017,6 +1029,9 @@ class NRReaderController extends GetxController {
       if (generation != _searchGeneration) return;
 
       _setDocumentSearchResults(results);
+      unawaited(
+        AnalyticsService.maybe?.logReaderInDocSearch(nrId, results.length),
+      );
       currentHitIndex.value = 0;
       activeHighlightQuery.value = trimmed;
 

@@ -43,6 +43,12 @@ class AnalyticsService extends GetxService {
   static const eventUpdatesCardShown = 'updates_card_shown';
   static const eventUpdatesCardTapped = 'updates_card_tapped';
   static const eventUpdatesCardDismissed = 'updates_card_dismissed';
+  static const eventCompanyProfileSaved = 'company_profile_saved';
+  static const eventChecklistItemToggle = 'checklist_item_toggle';
+  static const eventChecklistInfoOpen = 'checklist_info_open';
+  static const eventReaderInDocSearch = 'reader_in_doc_search';
+  static const eventSettingsChanged = 'settings_changed';
+  static const eventAdImpression = 'ad_impression';
 
   static const paramAcknowledgeReason = 'reason';
 
@@ -54,6 +60,37 @@ class AnalyticsService extends GetxService {
   static const paramUpdatesAvailableCount = 'updates_available_count';
   static const paramErrorCode = 'error_code';
   static const paramPendingCount = 'pending_count';
+  static const paramSegmentoId = 'segmento_id';
+  static const paramPorte = 'porte';
+  static const paramRiskFactorCount = 'risk_factor_count';
+  static const paramItemNumber = 'item_number';
+  static const paramChecked = 'checked';
+  static const paramSetting = 'setting';
+  static const paramSettingValue = 'value';
+  static const paramAdFormat = 'ad_format';
+
+  static const settingTheme = 'theme';
+  static const settingReaderFontSize = 'reader_font_size';
+
+  static const adFormatBanner = 'banner';
+  static const adFormatInterstitial = 'interstitial';
+
+  /// Alinhado à ordem de [CompanyProfileController.porteOptions].
+  static const _companyPorteLabels = [
+    'Até 10 funcionários',
+    '11 a 50 funcionários',
+    '51 a 100 funcionários',
+    '101 a 500 funcionários',
+    'Acima de 500 funcionários',
+  ];
+
+  static const _companyPorteSlugs = [
+    'ate_10',
+    '11_50',
+    '51_100',
+    '101_500',
+    'above_500',
+  ];
 
   static const userPropDownloadedNrBucket = 'downloaded_nr_bucket';
   static const userPropFavoriteCountBucket = 'favorite_count_bucket';
@@ -152,6 +189,73 @@ class AnalyticsService extends GetxService {
     eventUpdatesCardDismissed,
     {paramPendingCount: pendingCount},
   );
+
+  Future<void> logCompanyProfileSaved({
+    required String segmentoId,
+    required String porteLabel,
+    required int riskFactorCount,
+  }) => sendEvent(eventCompanyProfileSaved, {
+    paramSegmentoId: segmentoId,
+    paramPorte: companyPorteSlug(porteLabel),
+    paramRiskFactorCount: riskFactorCount,
+  });
+
+  Future<void> logChecklistItemToggle({
+    required String nrId,
+    required String itemNumber,
+    required bool checked,
+  }) => sendEvent(eventChecklistItemToggle, {
+    paramNrId: nrId,
+    paramItemNumber: itemNumber,
+    paramChecked: checked,
+  });
+
+  Future<void> logChecklistInfoOpen() =>
+      sendEvent(eventChecklistInfoOpen, const {});
+
+  Future<void> logReaderInDocSearch(String nrId, int resultCount) => sendEvent(
+    eventReaderInDocSearch,
+    {paramNrId: nrId, paramResultCount: resultCount},
+  );
+
+  Future<void> logSettingsChanged({
+    required String setting,
+    required String value,
+  }) => sendEvent(eventSettingsChanged, {
+    paramSetting: setting,
+    paramSettingValue: clipParam(value),
+  });
+
+  Future<void> logAdImpression({required String adFormat}) => sendEvent(
+    eventAdImpression,
+    {paramAdFormat: adFormat},
+  );
+
+  /// Slug de porte para GA4 (sem texto livre do formulário).
+  @visibleForTesting
+  static String companyPorteSlug(String porteLabel) {
+    final idx = _companyPorteLabels.indexOf(porteLabel);
+    if (idx < 0 || idx >= _companyPorteSlugs.length) return 'unknown';
+    return _companyPorteSlugs[idx];
+  }
+
+  @visibleForTesting
+  static String readerFontSizeValue(double px) {
+    final normalized = px.round();
+    if (!kReaderFontSizesForAnalytics.contains(normalized)) {
+      return 'unknown';
+    }
+    return 'size_$normalized';
+  }
+
+  /// Valores de fonte do leitor ([kReaderFontSizes]) como enums analytics.
+  static const kReaderFontSizesForAnalytics = [14, 16, 18, 20];
+
+  static String clipParam(String value) {
+    final trimmed = value.trim();
+    if (trimmed.length <= maxParamLength) return trimmed;
+    return trimmed.substring(0, maxParamLength);
+  }
 
   /// Faixas agregadas para coortes no GA4 (sem PII).
   @visibleForTesting

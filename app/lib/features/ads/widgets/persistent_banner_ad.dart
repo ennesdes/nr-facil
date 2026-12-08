@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:nrfacil/core/constants/app_config.dart';
 import 'package:nrfacil/core/constants/semantics/management_semantics_ids.dart';
+import 'package:nrfacil/core/services/analytics_service.dart';
 import 'package:nrfacil/core/utils/app_logger.dart';
 import 'package:nrfacil/features/ads/services/ads_service.dart';
 
@@ -77,6 +80,11 @@ class _PersistentBannerAdState extends State<PersistentBannerAd> {
       request: const AdRequest(),
       listener: BannerAdListener(
         onAdLoaded: (_) {
+          unawaited(
+            AnalyticsService.maybe?.logAdImpression(
+              adFormat: AnalyticsService.adFormatBanner,
+            ),
+          );
           if (mounted) {
             setState(() {
               _isLoaded = true;

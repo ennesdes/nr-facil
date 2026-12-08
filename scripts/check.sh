@@ -50,6 +50,11 @@ else
   echo "⚠ .maestro/flows/ci/ vazio ou ausente — pulando e2e semantics check"
 fi
 
+if [ -f "scripts/check_analytics_catalog.py" ]; then
+  echo "==> analytics catalog..."
+  python3 scripts/check_analytics_catalog.py || ERRORS=1
+fi
+
 if command -v python3 >/dev/null 2>&1; then
   echo "==> SDD gates (avisos)..."
   python3 scripts/check_feature_docs.py || true
