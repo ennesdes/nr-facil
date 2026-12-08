@@ -57,8 +57,14 @@ class AnalyticsService extends GetxService {
   static const eventSearchEmptyDownloadCta = 'search_empty_download_cta';
   static const eventFavoriteTooltipShown = 'favorite_tooltip_shown';
   static const eventFavoriteTooltipDismiss = 'favorite_tooltip_dismiss';
+  static const eventNotificationPrompt = 'notification_prompt';
 
   static const paramDownloadsRequested = 'downloads_requested';
+  static const paramAction = 'action';
+
+  static const notificationPromptShown = 'shown';
+  static const notificationPromptGranted = 'granted';
+  static const notificationPromptDenied = 'denied';
 
   static const paramAcknowledgeReason = 'reason';
 
@@ -261,6 +267,11 @@ class AnalyticsService extends GetxService {
 
   Future<void> logFavoriteTooltipDismiss(String nrId) =>
       sendEvent(eventFavoriteTooltipDismiss, {paramNrId: nrId});
+
+  Future<void> logNotificationPrompt(String action) => sendEvent(
+    eventNotificationPrompt,
+    {paramAction: action},
+  );
 
   /// Slug de porte para GA4 (sem texto livre do formulário).
   @visibleForTesting

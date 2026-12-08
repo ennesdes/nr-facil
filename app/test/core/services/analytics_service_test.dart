@@ -161,6 +161,16 @@ void main() {
       expect(fake.events[3].$2[AnalyticsService.paramResultCount], 0);
     });
 
+    test('logNotificationPrompt envia action', () async {
+      final fake = FakeAnalyticsService();
+      await fake.logNotificationPrompt(AnalyticsService.notificationPromptShown);
+      expect(fake.events.single.$1, AnalyticsService.eventNotificationPrompt);
+      expect(
+        fake.events.single.$2[AnalyticsService.paramAction],
+        AnalyticsService.notificationPromptShown,
+      );
+    });
+
     test('companyPorteSlug e readerFontSizeValue', () {
       expect(
         AnalyticsService.companyPorteSlug('Acima de 500 funcionários'),

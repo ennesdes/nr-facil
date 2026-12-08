@@ -12,7 +12,7 @@ app/lib/
 │   ├── constants/ (app_config, storage_keys, e2e_semantics_ids, official_sources)
 │   ├── controllers/theme_controller.dart
 │   ├── models/ (manifest, app_meta, company_profile, …)
-│   ├── services/ (content_service, storage_service, search_service, compliance_service)
+│   ├── services/ (content_service, storage_service, search_service, compliance_service, local_notification_service)
 │   ├── theme/
 │   └── widgets/
 └── features/

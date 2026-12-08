@@ -53,6 +53,7 @@ Telas e eventos-chave de produto. O código fica em `app/lib/core/services/analy
 | `search_empty_download_cta` | `nr_id` | toque no CTA da busca sem NRs baixadas |
 | `favorite_tooltip_shown` | `nr_id` | coachmark exibido na aba Normas |
 | `favorite_tooltip_dismiss` | `nr_id` | toque em **Entendi** |
+| `notification_prompt` | `action` (`shown`, `granted`, `denied`) | fluxo de permissão em `LocalNotificationService` após sync com pendências |
 
 Valores de `porte`: `ate_10`, `11_50`, `51_100`, `101_500`, `above_500`, `unknown`.
 

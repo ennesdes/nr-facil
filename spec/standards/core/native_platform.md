@@ -6,7 +6,7 @@
 
 - Novo plugin com canal nativo
 - Erro Gradle / `MissingPluginException`
-- Permissões (armazenamento, notificações futuras)
+- Permissões (armazenamento, POST_NOTIFICATIONS)
 - AdMob, Firebase, `url_launcher`
 
 ## Permissões
@@ -23,6 +23,7 @@
 | `firebase_core` / Crashlytics / Performance / Analytics | `google-services.json`; falha de init não bloqueia app; coleta desligada em debug; eventos em [`analytics.md`](analytics.md) |
 | `url_launcher` | PDF MTE e links externos |
 | `path_provider` | Cache de NRs offline |
+| `flutter_local_notifications` | Canal `nr_content_updates`; `POST_NOTIFICATIONS` no Manifest; permissão em runtime ao 1º sync com pendências; **core library desugaring** em `app/android/app/build.gradle.kts` (`isCoreLibraryDesugaringEnabled` + `desugar_jdk_libs`) |
 | `permission_handler` / galeria | Salvar imagem da NR se aplicável |
 
 ## iOS
