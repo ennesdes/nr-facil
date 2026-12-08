@@ -33,6 +33,25 @@ Telas e eventos-chave de produto. O código fica em `app/lib/core/services/analy
 | `open_official_pdf` | `nr_id` | `NrReaderHeader` / `ReaderFooter` (só se `launchUrl` abriu) |
 | `open_updates` | — | sino da `HomePage` |
 | `acknowledge_update` | `nr_id`, `reason` (`sheetView`, `itemTap`, `bannerDismiss`, `summaryButton`) | `ContentService.acknowledgeNrUpdate` |
+| `sync_metadata_started` | — | início de `ContentService.syncMetadata` |
+| `sync_metadata_result` | `success` (bool), `updates_available_count` (int) | fim de `ContentService.syncMetadata` |
+| `nr_download_success` | `nr_id` | download concluído (`_downloadNr` ou leitura com sucesso) |
+| `nr_download_fail` | `nr_id`, `error_code` | falha ou NR indisponível/revogada no download |
+| `verify_updates_tap` | — | `UpdatesController.checkForUpdates` |
+| `updates_card_shown` | `pending_count` (int) | card “Normas para revisar” exibido na home |
+| `updates_card_tapped` | `pending_count` (int) | toque no card (abre sheet) |
+| `updates_card_dismissed` | `pending_count` (int) | `ContentService.dismissPendingUpdatesCard` |
+
+### User properties (GA4)
+
+Atualizadas quando contagens ou perfil mudam (`AnalyticsService.refreshUserProperties`).
+
+| Propriedade | Valores | Origem |
+|-------------|---------|--------|
+| `downloaded_nr_bucket` | `0`, `1`, `2_5`, `6_10`, `11_plus` | NRs não revogadas com pacote offline completo |
+| `favorite_count_bucket` | `0`, `1`, `2_5`, `6_10`, `11_plus` | quantidade de favoritos |
+| `has_company_profile` | `true` / `false` | perfil NR-28 salvo localmente |
+| `ads_removed` | `true` / `false` | IAP `remove_ads_lifetime` ( `false` até Fase 6) |
 
 O SDK coleta automaticamente `first_open`, `session_start`, `user_engagement`, `app_update` e `in_app_purchase` (quando houver IAP).
 

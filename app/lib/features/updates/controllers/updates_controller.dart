@@ -61,6 +61,7 @@ class UpdatesController extends GetxController {
   /// assim, para não bloquear o modo offline).
   Future<void> checkForUpdates() async {
     if (isChecking.value) return;
+    unawaited(AnalyticsService.maybe?.logVerifyUpdatesTap());
     isChecking.value = true;
 
     final previousSyncedAt = _contentService.lastSyncedAt.value;

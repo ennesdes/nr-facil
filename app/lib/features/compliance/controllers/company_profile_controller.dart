@@ -13,6 +13,8 @@ import 'package:get/get.dart';
 
 import '../../../core/constants/storage_keys.dart';
 import '../../../core/models/company_profile.dart';
+import '../../../core/services/analytics_service.dart';
+import '../../../core/services/content_service.dart';
 import '../../../core/services/compliance_service.dart';
 import '../../../core/services/storage_service.dart';
 import '../../../core/utils/app_logger.dart';
@@ -158,6 +160,7 @@ class CompanyProfileController extends GetxController {
       profile.value = updatedProfile;
       isProfileSaved.value = true;
       AppLogger.info('CompanyProfile salvo com sucesso');
+      _refreshAnalyticsUserProperties();
 
       // Fecha esta tela — quem a abriu (HomeController ou ChecklistPage)
       // decide o que fazer em seguida (trocar de aba, recarregar o checklist).
@@ -192,8 +195,21 @@ class CompanyProfileController extends GetxController {
       isProfileSaved.value = false;
       saveError.value = null;
       AppLogger.info('CompanyProfile removido');
+      _refreshAnalyticsUserProperties();
     } catch (e, st) {
       AppLogger.error('Erro ao limpar CompanyProfile', e, st);
     }
+  }
+
+  void _refreshAnalyticsUserProperties() {
+    final contentRegistered = Get.isRegistered<ContentService>();
+    final content = contentRegistered ? Get.find<ContentService>() : null;
+    unawaited(
+      AnalyticsService.maybe?.refreshUserProperties(
+        downloadedNrCount: content?.downloadedNrCount ?? 0,
+        favoriteCount: content?.favoriteIds.length ?? 0,
+        hasCompanyProfile: hasProfile,
+      ),
+    );
   }
 }

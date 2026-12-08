@@ -68,5 +68,61 @@ void main() {
         AnalyticsService.paramSource: AnalyticsService.sourceBusca,
       });
     });
+
+    test('countBucket agrupa contagens para GA4', () {
+      expect(AnalyticsService.countBucket(0), '0');
+      expect(AnalyticsService.countBucket(1), '1');
+      expect(AnalyticsService.countBucket(5), '2_5');
+      expect(AnalyticsService.countBucket(10), '6_10');
+      expect(AnalyticsService.countBucket(99), '11_plus');
+    });
+
+    test('sync e download emitem parâmetros esperados', () async {
+      final fake = FakeAnalyticsService();
+
+      await fake.logSyncMetadataStarted();
+      await fake.logSyncMetadataResult(
+        success: true,
+        updatesAvailableCount: 3,
+      );
+      await fake.logNrDownloadSuccess('nr-06');
+      await fake.logNrDownloadFail(
+        'nr-99',
+        errorCode: AnalyticsService.errorCodeNotFound,
+      );
+      await fake.logVerifyUpdatesTap();
+      await fake.logUpdatesCardShown(2);
+
+      expect(fake.events.map((e) => e.$1), [
+        AnalyticsService.eventSyncMetadataStarted,
+        AnalyticsService.eventSyncMetadataResult,
+        AnalyticsService.eventNrDownloadSuccess,
+        AnalyticsService.eventNrDownloadFail,
+        AnalyticsService.eventVerifyUpdatesTap,
+        AnalyticsService.eventUpdatesCardShown,
+      ]);
+      expect(fake.events[1].$2[AnalyticsService.paramSuccess], true);
+      expect(
+        fake.events[1].$2[AnalyticsService.paramUpdatesAvailableCount],
+        3,
+      );
+    });
+
+    test('refreshUserProperties envia buckets e flags', () async {
+      final fake = FakeAnalyticsService();
+
+      await fake.refreshUserProperties(
+        downloadedNrCount: 7,
+        favoriteCount: 2,
+        hasCompanyProfile: true,
+      );
+
+      expect(fake.userProperties, {
+        AnalyticsService.userPropDownloadedNrBucket: '6_10',
+        AnalyticsService.userPropFavoriteCountBucket: '2_5',
+        AnalyticsService.userPropHasCompanyProfile: 'true',
+        AnalyticsService.userPropAdsRemoved: 'false',
+      });
+    });
   });
 }
