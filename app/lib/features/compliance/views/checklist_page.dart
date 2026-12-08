@@ -33,7 +33,10 @@ class ChecklistPage extends GetView<ChecklistController> {
         key: const ValueKey('compliance_info_button'),
         icon: const Icon(Icons.info_outline),
         tooltip: 'Sobre esta lista',
-        onPressed: () => ComplianceInfoSheet.show(context),
+        onPressed: () {
+          unawaited(AnalyticsService.maybe?.logChecklistInfoOpen());
+          ComplianceInfoSheet.show(context);
+        },
       ),
       IconButton(
         icon: const Icon(Icons.edit_outlined),

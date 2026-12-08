@@ -41,6 +41,16 @@ Telas e eventos-chave de produto. O código fica em `app/lib/core/services/analy
 | `updates_card_shown` | `pending_count` (int) | card “Normas para revisar” exibido na home |
 | `updates_card_tapped` | `pending_count` (int) | toque no card (abre sheet) |
 | `updates_card_dismissed` | `pending_count` (int) | `ContentService.dismissPendingUpdatesCard` |
+| `company_profile_saved` | `segmento_id`, `porte` (slug), `risk_factor_count` (int) | sucesso em `CompanyProfileController.saveProfile` — sem nome/CNPJ |
+| `checklist_item_toggle` | `nr_id`, `item_number`, `checked` (bool) | `ChecklistController.toggleItemChecked` |
+| `checklist_info_open` | — | ícone “Sobre esta lista” na aba Checklist |
+| `reader_in_doc_search` | `nr_id`, `result_count` (int) | `NRReaderController.searchInDocument` (sem texto da busca) |
+| `settings_changed` | `setting` (`theme`, `reader_font_size`), `value` (enum) | `ThemeController.setThemeMode`; tamanho de fonte no leitor |
+| `ad_impression` | `ad_format` (`banner`, `interstitial`) | banner carregado (`PersistentBannerAd`); interstitial exibido (`AdsService`) |
+
+Valores de `porte`: `ate_10`, `11_50`, `51_100`, `101_500`, `above_500`, `unknown`.
+
+Valores de `value` para `reader_font_size`: `size_14`, `size_16`, `size_18`, `size_20`, `unknown`.
 
 ### User properties (GA4)
 

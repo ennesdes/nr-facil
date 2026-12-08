@@ -124,5 +124,51 @@ void main() {
         AnalyticsService.userPropAdsRemoved: 'false',
       });
     });
+
+    test('eventos PR2 checklist, leitor, settings e ads', () async {
+      final fake = FakeAnalyticsService();
+
+      await fake.logCompanyProfileSaved(
+        segmentoId: 'industria',
+        porteLabel: '11 a 50 funcionários',
+        riskFactorCount: 2,
+      );
+      await fake.logChecklistItemToggle(
+        nrId: 'nr-28',
+        itemNumber: '1.1',
+        checked: true,
+      );
+      await fake.logChecklistInfoOpen();
+      await fake.logReaderInDocSearch('nr-06', 0);
+      await fake.logSettingsChanged(
+        setting: AnalyticsService.settingTheme,
+        value: 'dark',
+      );
+      await fake.logAdImpression(adFormat: AnalyticsService.adFormatBanner);
+
+      expect(fake.events.map((e) => e.$1), [
+        AnalyticsService.eventCompanyProfileSaved,
+        AnalyticsService.eventChecklistItemToggle,
+        AnalyticsService.eventChecklistInfoOpen,
+        AnalyticsService.eventReaderInDocSearch,
+        AnalyticsService.eventSettingsChanged,
+        AnalyticsService.eventAdImpression,
+      ]);
+      expect(
+        fake.events[0].$2[AnalyticsService.paramPorte],
+        '11_50',
+      );
+      expect(fake.events[3].$2[AnalyticsService.paramResultCount], 0);
+    });
+
+    test('companyPorteSlug e readerFontSizeValue', () {
+      expect(
+        AnalyticsService.companyPorteSlug('Acima de 500 funcionários'),
+        'above_500',
+      );
+      expect(AnalyticsService.companyPorteSlug('desconhecido'), 'unknown');
+      expect(AnalyticsService.readerFontSizeValue(18), 'size_18');
+      expect(AnalyticsService.readerFontSizeValue(15), 'unknown');
+    });
   });
 }

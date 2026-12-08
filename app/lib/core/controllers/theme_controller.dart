@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
 
 import '../constants/storage_keys.dart';
+import '../services/analytics_service.dart';
 
 /// Controla o tema global do app (system / light / dark).
 class ThemeController extends GetxController {
@@ -30,6 +33,12 @@ class ThemeController extends GetxController {
   void setThemeMode(ThemeMode mode) {
     themeMode.value = mode;
     _storage.write(StorageKeys.appThemeMode, mode.name);
+    unawaited(
+      AnalyticsService.maybe?.logSettingsChanged(
+        setting: AnalyticsService.settingTheme,
+        value: mode.name,
+      ),
+    );
   }
 
   void toggleDarkMode() {

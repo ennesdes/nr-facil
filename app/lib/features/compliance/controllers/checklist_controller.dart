@@ -7,9 +7,12 @@
 /// - Oferecer deep-link para o leitor da NR
 library;
 
+import 'dart:async';
+
 import 'package:get/get.dart';
 
 import '../../../core/constants/storage_keys.dart';
+import '../../../core/services/analytics_service.dart';
 import '../../../core/models/company_profile.dart';
 import '../../../core/models/compliance_item.dart';
 import '../../../core/services/compliance_service.dart';
@@ -150,6 +153,14 @@ class ChecklistController extends GetxController {
         item.itemNumber,
       );
       await storageService.write(storageKey, newValue);
+
+      unawaited(
+        AnalyticsService.maybe?.logChecklistItemToggle(
+          nrId: item.nrId,
+          itemNumber: item.itemNumber,
+          checked: newValue,
+        ),
+      );
 
       AppLogger.debug(
         'Item ${item.nrId} ${item.itemNumber} marcado como ${newValue ? "verificado" : "pendente"}',

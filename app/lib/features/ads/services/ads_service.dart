@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:nrfacil/core/constants/app_config.dart';
+import 'package:nrfacil/core/services/analytics_service.dart';
 import 'package:nrfacil/core/services/storage_service.dart';
 import 'package:nrfacil/core/utils/app_logger.dart';
 import 'package:nrfacil/features/ads/ads_eligibility.dart';
@@ -79,6 +82,13 @@ class AdsService extends GetxService {
 
     _isShowingInterstitial = true;
     ad.fullScreenContentCallback = FullScreenContentCallback(
+      onAdShowedFullScreenContent: (_) {
+        unawaited(
+          AnalyticsService.maybe?.logAdImpression(
+            adFormat: AnalyticsService.adFormatInterstitial,
+          ),
+        );
+      },
       onAdDismissedFullScreenContent: (dismissedAd) {
         dismissedAd.dispose();
         _interstitialAd = null;
