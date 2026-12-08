@@ -35,6 +35,14 @@ class AnalyticsService extends GetxService {
   static const eventOpenOfficialPdf = 'open_official_pdf';
   static const eventOpenUpdates = 'open_updates';
   static const eventAcknowledgeUpdate = 'acknowledge_update';
+  static const eventSyncMetadataStarted = 'sync_metadata_started';
+  static const eventSyncMetadataResult = 'sync_metadata_result';
+  static const eventNrDownloadSuccess = 'nr_download_success';
+  static const eventNrDownloadFail = 'nr_download_fail';
+  static const eventVerifyUpdatesTap = 'verify_updates_tap';
+  static const eventUpdatesCardShown = 'updates_card_shown';
+  static const eventUpdatesCardTapped = 'updates_card_tapped';
+  static const eventUpdatesCardDismissed = 'updates_card_dismissed';
 
   static const paramAcknowledgeReason = 'reason';
 
@@ -42,6 +50,19 @@ class AnalyticsService extends GetxService {
   static const paramSource = 'source';
   static const paramSearchTerm = 'search_term';
   static const paramResultCount = 'result_count';
+  static const paramSuccess = 'success';
+  static const paramUpdatesAvailableCount = 'updates_available_count';
+  static const paramErrorCode = 'error_code';
+  static const paramPendingCount = 'pending_count';
+
+  static const userPropDownloadedNrBucket = 'downloaded_nr_bucket';
+  static const userPropFavoriteCountBucket = 'favorite_count_bucket';
+  static const userPropHasCompanyProfile = 'has_company_profile';
+  static const userPropAdsRemoved = 'ads_removed';
+
+  static const errorCodeNotFound = 'not_found';
+  static const errorCodeRevoked = 'revoked';
+  static const errorCodeUnknown = 'unknown';
 
   static const sourceNormas = 'normas';
   static const sourceFavoritos = 'favoritos';
@@ -94,6 +115,79 @@ class AnalyticsService extends GetxService {
     paramAcknowledgeReason: reason.name,
   });
 
+  Future<void> logSyncMetadataStarted() =>
+      sendEvent(eventSyncMetadataStarted, const {});
+
+  Future<void> logSyncMetadataResult({
+    required bool success,
+    required int updatesAvailableCount,
+  }) => sendEvent(eventSyncMetadataResult, {
+    paramSuccess: success,
+    paramUpdatesAvailableCount: updatesAvailableCount,
+  });
+
+  Future<void> logNrDownloadSuccess(String nrId) =>
+      sendEvent(eventNrDownloadSuccess, {paramNrId: nrId});
+
+  Future<void> logNrDownloadFail(String nrId, {required String errorCode}) =>
+      sendEvent(eventNrDownloadFail, {
+        paramNrId: nrId,
+        paramErrorCode: errorCode,
+      });
+
+  Future<void> logVerifyUpdatesTap() =>
+      sendEvent(eventVerifyUpdatesTap, const {});
+
+  Future<void> logUpdatesCardShown(int pendingCount) => sendEvent(
+    eventUpdatesCardShown,
+    {paramPendingCount: pendingCount},
+  );
+
+  Future<void> logUpdatesCardTapped(int pendingCount) => sendEvent(
+    eventUpdatesCardTapped,
+    {paramPendingCount: pendingCount},
+  );
+
+  Future<void> logUpdatesCardDismissed(int pendingCount) => sendEvent(
+    eventUpdatesCardDismissed,
+    {paramPendingCount: pendingCount},
+  );
+
+  /// Faixas agregadas para coortes no GA4 (sem PII).
+  @visibleForTesting
+  static String countBucket(int count) {
+    if (count <= 0) return '0';
+    if (count == 1) return '1';
+    if (count <= 5) return '2_5';
+    if (count <= 10) return '6_10';
+    return '11_plus';
+  }
+
+  /// [adsRemoved] permanece `false` até a Fase 6 (IAP) — sem paywall neste ciclo.
+  Future<void> refreshUserProperties({
+    required int downloadedNrCount,
+    required int favoriteCount,
+    required bool hasCompanyProfile,
+    bool adsRemoved = false,
+  }) async {
+    await sendUserProperty(
+      userPropDownloadedNrBucket,
+      countBucket(downloadedNrCount),
+    );
+    await sendUserProperty(
+      userPropFavoriteCountBucket,
+      countBucket(favoriteCount),
+    );
+    await sendUserProperty(
+      userPropHasCompanyProfile,
+      hasCompanyProfile ? 'true' : 'false',
+    );
+    await sendUserProperty(
+      userPropAdsRemoved,
+      adsRemoved ? 'true' : 'false',
+    );
+  }
+
   /// Ponto único de envio de evento — sobrescrito pelo fake nos testes.
   @protected
   Future<void> sendEvent(String name, Map<String, Object> parameters) async {
@@ -119,6 +213,20 @@ class AnalyticsService extends GetxService {
       );
     } catch (e, st) {
       AppLogger.error('Falha ao enviar screen_view $name', e, st);
+    }
+  }
+
+  /// Ponto único de user property — sobrescrito pelo fake nos testes.
+  @protected
+  Future<void> sendUserProperty(String name, String value) async {
+    if (!_enabled) return;
+    try {
+      await FirebaseAnalytics.instance.setUserProperty(
+        name: name,
+        value: value,
+      );
+    } catch (e, st) {
+      AppLogger.error('Falha ao enviar user property $name', e, st);
     }
   }
 

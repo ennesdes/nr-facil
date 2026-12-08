@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:nrfacil/core/constants/semantics/home_semantics_ids.dart';
+import 'package:nrfacil/core/services/analytics_service.dart';
 import 'package:nrfacil/core/services/content_service.dart';
 import 'package:nrfacil/core/theme/app_spacing.dart';
 import 'package:nrfacil/core/widgets/nr_badge.dart';
@@ -55,7 +58,14 @@ class PendingUpdatesSection extends StatelessWidget {
                 Expanded(
                   child: InkWell(
                     borderRadius: BorderRadius.circular(AppRadius.sm),
-                    onTap: () => UpdatesBottomSheet.showAllPending(context),
+                    onTap: () {
+                      unawaited(
+                        AnalyticsService.maybe?.logUpdatesCardTapped(
+                          entries.length,
+                        ),
+                      );
+                      UpdatesBottomSheet.showAllPending(context);
+                    },
                     child: Row(
                       children: [
                         UpdateHighlight.leadingStripe(

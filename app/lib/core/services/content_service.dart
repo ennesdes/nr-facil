@@ -130,6 +130,7 @@ class ContentService extends GetxService {
     // Atualizar contagem de atualizações não lidas
     _updateUnreadCount();
     _updateOfflineDownloadNeeded();
+    _refreshAnalyticsUserProperties();
   }
 
   @override
@@ -156,9 +157,12 @@ class ContentService extends GetxService {
 
     isSyncing.value = true;
     lastError.value = null;
+    unawaited(AnalyticsService.maybe?.logSyncMetadataStarted());
 
+    var success = false;
     try {
-      return await runPerformanceTrace('sync_metadata', _fetchRemoteMetadata);
+      success = await runPerformanceTrace('sync_metadata', _fetchRemoteMetadata);
+      return success;
     } catch (e, st) {
       lastError.value = UserMessages.syncFailed;
       AppLogger.error('Erro na sincronização de metadados', e, st);
@@ -167,6 +171,12 @@ class ContentService extends GetxService {
     } finally {
       isSyncing.value = false;
       initialSyncComplete.value = true;
+      unawaited(
+        AnalyticsService.maybe?.logSyncMetadataResult(
+          success: success,
+          updatesAvailableCount: updatedNrs.length,
+        ),
+      );
     }
   }
 
@@ -487,10 +497,32 @@ class ContentService extends GetxService {
     final currentManifest = manifest.value;
     if (currentManifest == null || currentManifest.nrs.isEmpty) {
       offlineDownloadNeeded.value = false;
+      _refreshAnalyticsUserProperties();
       return;
     }
 
     offlineDownloadNeeded.value = currentManifest.nrs.any(_needsFullDownload);
+    _refreshAnalyticsUserProperties();
+  }
+
+  /// NRs não revogadas com pacote offline completo (para user properties).
+  int get downloadedNrCount {
+    final currentManifest = manifest.value;
+    if (currentManifest == null) return 0;
+    return currentManifest.nrs
+        .where((entry) => !entry.isRevoked && isNrFullyCached(entry.id))
+        .length;
+  }
+
+  void _refreshAnalyticsUserProperties() {
+    final hasProfile = GetStorage().read(StorageKeys.companyProfile) != null;
+    unawaited(
+      AnalyticsService.maybe?.refreshUserProperties(
+        downloadedNrCount: downloadedNrCount,
+        favoriteCount: favoriteIds.length,
+        hasCompanyProfile: hasProfile,
+      ),
+    );
   }
 
   /// NR precisa de download completo quando o pacote offline está ausente
@@ -557,8 +589,9 @@ class ContentService extends GetxService {
   Future<bool> _runDownloadForReading(ManifestEntry entry) async {
     final nrId = entry.id;
     _trackNrDownloadStart(nrId);
+    var succeeded = false;
     try {
-      return await runPerformanceTrace('download_for_reading', () async {
+      succeeded = await runPerformanceTrace('download_for_reading', () async {
         if (!isNrContentCached(nrId)) {
           await _downloadNrCore(entry);
         }
@@ -567,10 +600,28 @@ class ContentService extends GetxService {
         }
         return isNrContentCached(nrId);
       }, attributes: {'nr_id': nrId});
+      if (succeeded) {
+        unawaited(AnalyticsService.maybe?.logNrDownloadSuccess(nrId));
+        _refreshAnalyticsUserProperties();
+      } else {
+        unawaited(
+          AnalyticsService.maybe?.logNrDownloadFail(
+            nrId,
+            errorCode: AnalyticsService.errorCodeUnknown,
+          ),
+        );
+      }
+      return succeeded;
     } catch (e, st) {
       lastError.value = UserMessages.nrDownloadFailed;
       AppLogger.error('Erro no download para leitura de $nrId', e, st);
       await reportUnexpectedError('download_for_reading:$nrId', e, st);
+      unawaited(
+        AnalyticsService.maybe?.logNrDownloadFail(
+          nrId,
+          errorCode: AnalyticsService.errorCodeUnknown,
+        ),
+      );
       return false;
     } finally {
       _trackNrDownloadEnd(nrId);
@@ -594,10 +645,22 @@ class ContentService extends GetxService {
     final entry = manifest.value?.findNr(nrId);
     if (entry == null) {
       lastError.value = UserMessages.nrNotAvailable(nrId);
+      unawaited(
+        AnalyticsService.maybe?.logNrDownloadFail(
+          nrId,
+          errorCode: AnalyticsService.errorCodeNotFound,
+        ),
+      );
       return false;
     }
     if (entry.isRevoked) {
       lastError.value = UserMessages.nrRevoked;
+      unawaited(
+        AnalyticsService.maybe?.logNrDownloadFail(
+          nrId,
+          errorCode: AnalyticsService.errorCodeRevoked,
+        ),
+      );
       return false;
     }
 
@@ -637,13 +700,25 @@ class ContentService extends GetxService {
 
   /// Download completo de uma NR (.md + JSONs + assets).
   Future<void> _downloadNr(ManifestEntry entry) async {
-    await _downloadNrCore(entry);
-    final nrDir = Directory('${_cacheDir.path}/content/${entry.id}');
-    await _downloadAssets(nrDir, entry.id);
-    GetStorage().write(StorageKeys.nrLastSyncedHash(entry.id), entry.hash);
-    _notifyAssetsUpdated(entry.id);
-    _updateOfflineDownloadNeeded();
-    AppLogger.info('NR ${entry.id} sincronizada com sucesso');
+    final nrId = entry.id;
+    try {
+      await _downloadNrCore(entry);
+      final nrDir = Directory('${_cacheDir.path}/content/$nrId');
+      await _downloadAssets(nrDir, nrId);
+      GetStorage().write(StorageKeys.nrLastSyncedHash(nrId), entry.hash);
+      _notifyAssetsUpdated(nrId);
+      _updateOfflineDownloadNeeded();
+      AppLogger.info('NR $nrId sincronizada com sucesso');
+      unawaited(AnalyticsService.maybe?.logNrDownloadSuccess(nrId));
+    } catch (e, st) {
+      unawaited(
+        AnalyticsService.maybe?.logNrDownloadFail(
+          nrId,
+          errorCode: AnalyticsService.errorCodeUnknown,
+        ),
+      );
+      rethrow;
+    }
   }
 
   /// Fase 1: texto e JSONs auxiliares (rápido — suficiente para abrir o leitor).
@@ -1133,16 +1208,27 @@ class ContentService extends GetxService {
     final dismissed = GetStorage().read<String?>(
       StorageKeys.pendingUpdatesCardDismissedSnapshot,
     );
-    pendingUpdatesCardVisible.value = current != dismissed;
+    final shouldShow = current != dismissed;
+    final wasVisible = pendingUpdatesCardVisible.value;
+    pendingUpdatesCardVisible.value = shouldShow;
+    if (shouldShow && !wasVisible) {
+      unawaited(
+        AnalyticsService.maybe?.logUpdatesCardShown(updatedNrs.length),
+      );
+    }
   }
 
   /// Dispensar card de atualizações pendentes na home.
   void dismissPendingUpdatesCard() {
+    final pendingCount = updatedNrs.length;
     GetStorage().write(
       StorageKeys.pendingUpdatesCardDismissedSnapshot,
       pendingUpdatesSnapshot(),
     );
     pendingUpdatesCardVisible.value = false;
+    unawaited(
+      AnalyticsService.maybe?.logUpdatesCardDismissed(pendingCount),
+    );
   }
 
   /// Buscar entrada de atualização mais recente para uma NR.
@@ -1340,6 +1426,7 @@ class ContentService extends GetxService {
     favoritesVersion.value++;
     GetStorage().write(StorageKeys.favoriteNrs, updated);
     unawaited(AnalyticsService.maybe?.logFavorite(nrId, added: !wasFavorite));
+    _refreshAnalyticsUserProperties();
   }
 
   Future<void> _prefetchSingleFavorite(String nrId) async {
