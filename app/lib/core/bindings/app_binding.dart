@@ -9,6 +9,7 @@ import '../controllers/theme_controller.dart';
 import '../services/analytics_service.dart';
 import '../services/compliance_service.dart';
 import '../services/content_service.dart';
+import '../services/local_notification_service.dart';
 import '../services/search_service.dart';
 import '../services/storage_service.dart';
 
@@ -55,6 +56,13 @@ class AppBinding extends Bindings {
 
     // ComplianceService — carrega dataset de conformidade
     Get.put<ComplianceService>(ComplianceService(), permanent: true);
+
+    if (!Get.isRegistered<LocalNotificationService>()) {
+      Get.put<LocalNotificationService>(
+        LocalNotificationService(),
+        permanent: true,
+      );
+    }
 
     // ContentService — sincroniza e cache de NRs
     Get.put<ContentService>(

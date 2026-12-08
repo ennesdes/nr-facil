@@ -25,6 +25,7 @@ import '../utils/crash_reporting.dart';
 import '../utils/performance_monitoring.dart';
 import '../utils/user_messages.dart';
 import 'analytics_service.dart';
+import 'local_notification_service.dart';
 
 /// ContentService — sincronizar e cache de NRs offline.
 ///
@@ -171,10 +172,17 @@ class ContentService extends GetxService {
     } finally {
       isSyncing.value = false;
       initialSyncComplete.value = true;
+      final updatesCount = updatedNrs.length;
       unawaited(
         AnalyticsService.maybe?.logSyncMetadataResult(
           success: success,
-          updatesAvailableCount: updatedNrs.length,
+          updatesAvailableCount: updatesCount,
+        ),
+      );
+      unawaited(
+        LocalNotificationService.maybe?.onSyncMetadataCompleted(
+          success: success,
+          updatesAvailableCount: updatesCount,
         ),
       );
     }

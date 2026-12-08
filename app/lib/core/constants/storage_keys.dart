@@ -49,6 +49,10 @@ class StorageKeys {
   static const String hasSeenFavoriteTooltip =
       '${_prefix}has_seen_favorite_tooltip';
 
+  /// Prompt de permissão de notificação do sistema já exibido (grant ou deny).
+  static const String notificationPermissionPromptCompleted =
+      '${_prefix}notification_permission_prompt_completed';
+
   // Compliance
   static const String companyProfile = '${_prefix}company_profile';
   static String complianceItemChecked(String nrId, String itemNumber) =>
