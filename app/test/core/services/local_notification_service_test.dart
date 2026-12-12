@@ -107,38 +107,42 @@ void main() {
       );
     });
 
-    test('primeiro sync com pendências sem permissão pede e registra analytics',
-        () async {
-      final service = buildService(
-        notificationsEnabled: false,
-        requestPermission: () async => true,
-      );
-      Get.put(service);
+    test(
+      'primeiro sync com pendências sem permissão pede e registra analytics',
+      () async {
+        final service = buildService(
+          notificationsEnabled: false,
+          requestPermission: () async => true,
+        );
+        Get.put(service);
 
-      await service.onSyncMetadataCompleted(
-        success: true,
-        updatesAvailableCount: 3,
-      );
+        await service.onSyncMetadataCompleted(
+          success: true,
+          updatesAvailableCount: 3,
+        );
 
-      expect(
-        storage.read(StorageKeys.notificationPermissionPromptCompleted),
-        isTrue,
-      );
-      expect(shownNotifications, hasLength(1));
-      expect(
-        analytics.events.map((e) => (e.$1, e.$2[AnalyticsService.paramAction])),
-        [
-          (
-            AnalyticsService.eventNotificationPrompt,
-            AnalyticsService.notificationPromptShown,
+        expect(
+          storage.read(StorageKeys.notificationPermissionPromptCompleted),
+          isTrue,
+        );
+        expect(shownNotifications, hasLength(1));
+        expect(
+          analytics.events.map(
+            (e) => (e.$1, e.$2[AnalyticsService.paramAction]),
           ),
-          (
-            AnalyticsService.eventNotificationPrompt,
-            AnalyticsService.notificationPromptGranted,
-          ),
-        ],
-      );
-    });
+          [
+            (
+              AnalyticsService.eventNotificationPrompt,
+              AnalyticsService.notificationPromptShown,
+            ),
+            (
+              AnalyticsService.eventNotificationPrompt,
+              AnalyticsService.notificationPromptGranted,
+            ),
+          ],
+        );
+      },
+    );
 
     test('negação de permissão grava flag e não exibe notificação', () async {
       final service = buildService(

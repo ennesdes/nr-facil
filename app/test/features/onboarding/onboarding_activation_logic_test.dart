@@ -49,10 +49,7 @@ void main() {
     });
 
     test('fallback para nr-01', () {
-      expect(
-        resolvePopularNrId(availableNrIds: {'nr-10', 'nr-01'}),
-        'nr-01',
-      );
+      expect(resolvePopularNrId(availableNrIds: {'nr-10', 'nr-01'}), 'nr-01');
     });
   });
 }

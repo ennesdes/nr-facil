@@ -26,16 +26,14 @@ class FavoriteTooltipBanner extends StatelessWidget {
           children: [
             Text(
               OnboardingCopy.favoriteTooltipTitle,
-              style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                color: colorScheme.onPrimaryContainer,
-              ),
+              style: Theme.of(context).textTheme.titleSmall
+                  ?.copyWith(color: colorScheme.onPrimaryContainer),
             ),
             const SizedBox(height: AppSpacing.xs),
             Text(
               OnboardingCopy.favoriteTooltipBody,
-              style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                color: colorScheme.onPrimaryContainer,
-              ),
+              style: Theme.of(context).textTheme.bodySmall
+                  ?.copyWith(color: colorScheme.onPrimaryContainer),
             ),
             const SizedBox(height: AppSpacing.sm),
             Align(

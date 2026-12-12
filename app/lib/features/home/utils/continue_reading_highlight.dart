@@ -2,7 +2,9 @@
 library;
 
 /// Intervalo mínimo sem abrir a mesma NR para destacar o card na home.
-const Duration kContinueReadingRetentionHighlightThreshold = Duration(hours: 24);
+const Duration kContinueReadingRetentionHighlightThreshold = Duration(
+  hours: 24,
+);
 
 /// Destaca o card quando a última leitura da NR foi há pelo menos [threshold].
 bool shouldHighlightContinueReading({

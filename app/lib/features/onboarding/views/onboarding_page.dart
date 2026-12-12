@@ -114,7 +114,10 @@ class _SegmentStep extends StatelessWidget {
           const Spacer(),
           Row(
             children: [
-              TextButton(onPressed: onSkip, child: const Text(OnboardingCopy.skip)),
+              TextButton(
+                onPressed: onSkip,
+                child: const Text(OnboardingCopy.skip),
+              ),
               const Spacer(),
               FilledButton(
                 onPressed: onNext,
@@ -200,7 +203,9 @@ class _DownloadsStep extends StatelessWidget {
           FilledButton(
             onPressed: isDownloading ? null : onDownload,
             child: Text(
-              isDownloading ? OnboardingCopy.downloading : OnboardingCopy.downloadAndStart,
+              isDownloading
+                  ? OnboardingCopy.downloading
+                  : OnboardingCopy.downloadAndStart,
             ),
           ),
         ],

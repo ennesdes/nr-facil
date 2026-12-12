@@ -70,10 +70,7 @@ class ContinuarLeituraCard extends StatelessWidget {
           child: Row(
             children: [
               if (hasUpdate)
-                UpdateHighlight.leadingStripe(
-                  context: context,
-                  visible: true,
-                )
+                UpdateHighlight.leadingStripe(context: context, visible: true)
               else
                 UpdateHighlight.retentionLeadingStripe(
                   context: context,

@@ -30,10 +30,10 @@ class LocalNotificationService extends GetxService {
     })?
     showNotification,
     @visibleForTesting this.disableNativeInit = false,
-  })  : _plugin = plugin ?? FlutterLocalNotificationsPlugin(),
-        _notificationsEnabledOverride = notificationsEnabled,
-        _requestPermissionOverride = requestPermission,
-        _showNotificationOverride = showNotification;
+  }) : _plugin = plugin ?? FlutterLocalNotificationsPlugin(),
+       _notificationsEnabledOverride = notificationsEnabled,
+       _requestPermissionOverride = requestPermission,
+       _showNotificationOverride = showNotification;
 
   @visibleForTesting
   final bool disableNativeInit;
@@ -64,8 +64,7 @@ class LocalNotificationService extends GetxService {
 
   var _initialized = false;
 
-  StorageService get _storage =>
-      _storageService ?? Get.find<StorageService>();
+  StorageService get _storage => _storageService ?? Get.find<StorageService>();
 
   @override
   Future<void> onInit() async {
@@ -81,8 +80,9 @@ class LocalNotificationService extends GetxService {
       return;
     }
 
-    const androidSettings =
-        AndroidInitializationSettings('@mipmap/ic_launcher');
+    const androidSettings = AndroidInitializationSettings(
+      '@mipmap/ic_launcher',
+    );
     const initSettings = InitializationSettings(android: androidSettings);
 
     try {

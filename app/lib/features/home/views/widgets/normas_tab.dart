@@ -90,8 +90,7 @@ class NormasTab extends StatelessWidget {
           if (activation.showFavoriteTooltip.value)
             SliverToBoxAdapter(
               child: FavoriteTooltipBanner(
-                onDismiss: () =>
-                    unawaited(activation.dismissFavoriteTooltip()),
+                onDismiss: () => unawaited(activation.dismissFavoriteTooltip()),
               ),
             ),
           const SliverToBoxAdapter(child: NormasListHeader()),

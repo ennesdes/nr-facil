@@ -192,20 +192,14 @@ class AnalyticsService extends GetxService {
   Future<void> logVerifyUpdatesTap() =>
       sendEvent(eventVerifyUpdatesTap, const {});
 
-  Future<void> logUpdatesCardShown(int pendingCount) => sendEvent(
-    eventUpdatesCardShown,
-    {paramPendingCount: pendingCount},
-  );
+  Future<void> logUpdatesCardShown(int pendingCount) =>
+      sendEvent(eventUpdatesCardShown, {paramPendingCount: pendingCount});
 
-  Future<void> logUpdatesCardTapped(int pendingCount) => sendEvent(
-    eventUpdatesCardTapped,
-    {paramPendingCount: pendingCount},
-  );
+  Future<void> logUpdatesCardTapped(int pendingCount) =>
+      sendEvent(eventUpdatesCardTapped, {paramPendingCount: pendingCount});
 
-  Future<void> logUpdatesCardDismissed(int pendingCount) => sendEvent(
-    eventUpdatesCardDismissed,
-    {paramPendingCount: pendingCount},
-  );
+  Future<void> logUpdatesCardDismissed(int pendingCount) =>
+      sendEvent(eventUpdatesCardDismissed, {paramPendingCount: pendingCount});
 
   Future<void> logCompanyProfileSaved({
     required String segmentoId,
@@ -243,10 +237,8 @@ class AnalyticsService extends GetxService {
     paramSettingValue: clipParam(value),
   });
 
-  Future<void> logAdImpression({required String adFormat}) => sendEvent(
-    eventAdImpression,
-    {paramAdFormat: adFormat},
-  );
+  Future<void> logAdImpression({required String adFormat}) =>
+      sendEvent(eventAdImpression, {paramAdFormat: adFormat});
 
   Future<void> logOnboardingComplete({
     required String segmentoId,
@@ -268,10 +260,8 @@ class AnalyticsService extends GetxService {
   Future<void> logFavoriteTooltipDismiss(String nrId) =>
       sendEvent(eventFavoriteTooltipDismiss, {paramNrId: nrId});
 
-  Future<void> logNotificationPrompt(String action) => sendEvent(
-    eventNotificationPrompt,
-    {paramAction: action},
-  );
+  Future<void> logNotificationPrompt(String action) =>
+      sendEvent(eventNotificationPrompt, {paramAction: action});
 
   /// Slug de porte para GA4 (sem texto livre do formulário).
   @visibleForTesting
@@ -328,10 +318,7 @@ class AnalyticsService extends GetxService {
       userPropHasCompanyProfile,
       hasCompanyProfile ? 'true' : 'false',
     );
-    await sendUserProperty(
-      userPropAdsRemoved,
-      adsRemoved ? 'true' : 'false',
-    );
+    await sendUserProperty(userPropAdsRemoved, adsRemoved ? 'true' : 'false');
   }
 
   /// Ponto único de envio de evento — sobrescrito pelo fake nos testes.

@@ -127,10 +127,7 @@ class PendingUpdatesSection extends StatelessWidget {
                     ),
                   ),
                 ),
-                Icon(
-                  Icons.chevron_right,
-                  color: colorScheme.onSurfaceVariant,
-                ),
+                Icon(Icons.chevron_right, color: colorScheme.onSurfaceVariant),
                 Semantics(
                   identifier: HomeSemanticsIds.pendingUpdatesCardDismiss,
                   button: true,

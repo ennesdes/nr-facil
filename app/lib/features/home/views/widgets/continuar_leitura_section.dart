@@ -28,8 +28,11 @@ class ContinuarLeituraSection extends StatelessWidget {
         lastOpenedNrId,
       );
       final progress = contentService.getReadingProgressPercent(lastOpenedNrId);
-      final historyEntry = contentService.getReadingHistoryEntry(lastOpenedNrId);
-      final highlightRetention = historyEntry != null &&
+      final historyEntry = contentService.getReadingHistoryEntry(
+        lastOpenedNrId,
+      );
+      final highlightRetention =
+          historyEntry != null &&
           shouldHighlightContinueReading(
             lastAccessedAt: historyEntry.lastAccessedAt,
             now: DateTime.now(),

@@ -30,8 +30,7 @@ class OnboardingActivationController extends GetxController {
     return manifest.nrs.where((e) => !e.isRevoked).map((e) => e.id).toSet();
   }
 
-  String get popularNrId =>
-      resolvePopularNrId(availableNrIds: _availableNrIds);
+  String get popularNrId => resolvePopularNrId(availableNrIds: _availableNrIds);
 
   ManifestEntry? get popularNrEntry {
     final manifest = contentService.manifest.value;
@@ -85,9 +84,7 @@ class OnboardingActivationController extends GetxController {
 
     if (!_loggedFavoriteTooltipShown) {
       _loggedFavoriteTooltipShown = true;
-      unawaited(
-        AnalyticsService.maybe?.logFavoriteTooltipShown(targetId),
-      );
+      unawaited(AnalyticsService.maybe?.logFavoriteTooltipShown(targetId));
     }
   }
 

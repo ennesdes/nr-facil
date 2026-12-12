@@ -81,10 +81,7 @@ void main() {
       final fake = FakeAnalyticsService();
 
       await fake.logSyncMetadataStarted();
-      await fake.logSyncMetadataResult(
-        success: true,
-        updatesAvailableCount: 3,
-      );
+      await fake.logSyncMetadataResult(success: true, updatesAvailableCount: 3);
       await fake.logNrDownloadSuccess('nr-06');
       await fake.logNrDownloadFail(
         'nr-99',
@@ -102,10 +99,7 @@ void main() {
         AnalyticsService.eventUpdatesCardShown,
       ]);
       expect(fake.events[1].$2[AnalyticsService.paramSuccess], true);
-      expect(
-        fake.events[1].$2[AnalyticsService.paramUpdatesAvailableCount],
-        3,
-      );
+      expect(fake.events[1].$2[AnalyticsService.paramUpdatesAvailableCount], 3);
     });
 
     test('refreshUserProperties envia buckets e flags', () async {
@@ -154,16 +148,15 @@ void main() {
         AnalyticsService.eventSettingsChanged,
         AnalyticsService.eventAdImpression,
       ]);
-      expect(
-        fake.events[0].$2[AnalyticsService.paramPorte],
-        '11_50',
-      );
+      expect(fake.events[0].$2[AnalyticsService.paramPorte], '11_50');
       expect(fake.events[3].$2[AnalyticsService.paramResultCount], 0);
     });
 
     test('logNotificationPrompt envia action', () async {
       final fake = FakeAnalyticsService();
-      await fake.logNotificationPrompt(AnalyticsService.notificationPromptShown);
+      await fake.logNotificationPrompt(
+        AnalyticsService.notificationPromptShown,
+      );
       expect(fake.events.single.$1, AnalyticsService.eventNotificationPrompt);
       expect(
         fake.events.single.$2[AnalyticsService.paramAction],

@@ -162,7 +162,10 @@ class ContentService extends GetxService {
 
     var success = false;
     try {
-      success = await runPerformanceTrace('sync_metadata', _fetchRemoteMetadata);
+      success = await runPerformanceTrace(
+        'sync_metadata',
+        _fetchRemoteMetadata,
+      );
       return success;
     } catch (e, st) {
       lastError.value = UserMessages.syncFailed;
@@ -718,7 +721,7 @@ class ContentService extends GetxService {
       _updateOfflineDownloadNeeded();
       AppLogger.info('NR $nrId sincronizada com sucesso');
       unawaited(AnalyticsService.maybe?.logNrDownloadSuccess(nrId));
-    } catch (e, st) {
+    } catch (e) {
       unawaited(
         AnalyticsService.maybe?.logNrDownloadFail(
           nrId,
@@ -1220,9 +1223,7 @@ class ContentService extends GetxService {
     final wasVisible = pendingUpdatesCardVisible.value;
     pendingUpdatesCardVisible.value = shouldShow;
     if (shouldShow && !wasVisible) {
-      unawaited(
-        AnalyticsService.maybe?.logUpdatesCardShown(updatedNrs.length),
-      );
+      unawaited(AnalyticsService.maybe?.logUpdatesCardShown(updatedNrs.length));
     }
   }
 
@@ -1234,9 +1235,7 @@ class ContentService extends GetxService {
       pendingUpdatesSnapshot(),
     );
     pendingUpdatesCardVisible.value = false;
-    unawaited(
-      AnalyticsService.maybe?.logUpdatesCardDismissed(pendingCount),
-    );
+    unawaited(AnalyticsService.maybe?.logUpdatesCardDismissed(pendingCount));
   }
 
   /// Buscar entrada de atualização mais recente para uma NR.

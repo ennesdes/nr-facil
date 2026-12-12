@@ -95,8 +95,7 @@ class OnboardingController extends GetxController {
   }
 
   Future<void> goNextFromSegment() async {
-    if (segmentoIdSelected.value == null ||
-        segmentoIdSelected.value!.isEmpty) {
+    if (segmentoIdSelected.value == null || segmentoIdSelected.value!.isEmpty) {
       await skipSegment();
       return;
     }

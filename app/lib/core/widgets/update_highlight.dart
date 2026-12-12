@@ -64,14 +64,12 @@ abstract final class UpdateHighlight {
   static Color retentionBackgroundColor(
     BuildContext context,
     ColorScheme colorScheme,
-  ) =>
-      colorScheme.primaryContainer.withValues(alpha: 0.38);
+  ) => colorScheme.primaryContainer.withValues(alpha: 0.38);
 
   static Color retentionBorderColor(
     BuildContext context,
     ColorScheme colorScheme,
-  ) =>
-      colorScheme.primary.withValues(alpha: 0.45);
+  ) => colorScheme.primary.withValues(alpha: 0.45);
 
   static Widget retentionLeadingStripe({
     required BuildContext context,
