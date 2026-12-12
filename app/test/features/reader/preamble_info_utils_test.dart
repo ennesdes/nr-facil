@@ -93,8 +93,7 @@ void main() {
       final preamble = NrPreamble(
         blocks: [
           const NrParagraphBlock(
-            text:
-                'Portaria MTb nº 3.214, de 08 de junho de 1978 D.O.U. # 06/07/78',
+            text: 'Portaria MTb nº 3.214, de 08 de junho de 1978 D.O.U. # 06/07/78',
           ),
         ],
       );
