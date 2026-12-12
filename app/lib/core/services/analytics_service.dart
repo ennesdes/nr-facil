@@ -281,7 +281,6 @@ class AnalyticsService extends GetxService {
     return _companyPorteSlugs[idx];
   }
 
-  @visibleForTesting
   static String readerFontSizeValue(double px) {
     final normalized = px.round();
     if (!kReaderFontSizesForAnalytics.contains(normalized)) {
