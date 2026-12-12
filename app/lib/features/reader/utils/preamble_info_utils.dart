@@ -61,7 +61,7 @@ final _sumarioPattern = RegExp(
 );
 
 final _douPattern = RegExp(
-  r'D\.?\s*O\.?\s*U\.?\s*[:\*\s]*([\d/]+(?:\s+Repub\.\s+[\d/]+)?)',
+  r'D\.?\s*O\.?\s*U\.?\s*[:\*\s#]*([\d/]+(?:\s+Repub\.\s+[\d/]+)?)',
   caseSensitive: false,
 );
 
