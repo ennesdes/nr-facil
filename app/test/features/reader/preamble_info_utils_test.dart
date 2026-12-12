@@ -89,6 +89,22 @@ void main() {
       expect(info.originalPublication!.douDate, '22/03/24');
     });
 
+    test('parágrafo com D.O.U. # antes da data (artefato PDF)', () {
+      final preamble = NrPreamble(
+        blocks: [
+          const NrParagraphBlock(
+            text:
+                'Portaria MTb nº 3.214, de 08 de junho de 1978 D.O.U. # 06/07/78',
+          ),
+        ],
+      );
+
+      final info = parsePreambleInfo(preamble);
+
+      expect(info.originalPublication, isNotNull);
+      expect(info.originalPublication!.douDate, '06/07/78');
+    });
+
     test('parágrafo com sumário não inclui conteúdo do sumário', () {
       final preamble = NrPreamble(
         blocks: [
