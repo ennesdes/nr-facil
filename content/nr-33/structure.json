@@ -4,15 +4,7 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_ # **NR 33 - SEGURANÇA E SAÚDE NOS TRABALHOS EM ESPAÇOS CONFINADOS**"
-      },
-      {
-        "type": "table",
-        "markdown": "| **Publicação** | **D.O.U.** |\n| --- | --- |\n| Portaria MTE n.º202, 22 de dezembro de 2006 | 27/12/06 |\n| **Alterações/Atualizações** | **D.O.U.** |\n| Portaria MTE n.º1.409, 29 de agosto de 2012 | 31/08/12 |\n| Portaria SEPRT n.º915, de 30 de julho de 2019 | 31/07/19 |\n| Portaria SEPRT n.º1.690, de 15 de junho de 2022 | 24/06/22 |"
-      },
-      {
-        "type": "paragraph",
-        "text": "_(Redação dada pela Portaria MTE n.º 1.690, de 15 de junho de 2022)_"
+        "text": "# **NR 33 - SEGURANÇA E SAÚDE NOS TRABALHOS EM ESPAÇOS CONFINADOS** **Publicação D.O.U.** Portaria MTE nº 202, 22 de dezembro de 2006 27/12/06 **Alterações/Atualizações** **D.O.U.** Portaria MTE nº 1.409, 29 de agosto de 2012 31/08/12 Portaria SEPRT nº 915, de 30 de julho de 2019 31/07/19 Portaria SEPRT nº 1.690, de 15 de junho de 2022 24/06/22 _(Redação dada pela Portaria MTE nº 1.690, de 15 de junho de 2022)_ # **SUMÁRIO** 33.1. Objetivo 33.2. Campo de aplicação 33.3. Responsabilidades 33.4. Gerenciamento de Riscos Ocupacionais 33.5. Medidas de Prevenção em Espaços Confinados 33.6. Capacitação 33.7. Disposições gerais Anexo I - Sinalização obrigatória para espaço confinado Anexo II - Modelo de Permissão de Entrada e Trabalho - PET Anexo III - Capacitação, carga horária, periodicidade e conteúdo programático Glossário"
       }
     ]
   },
@@ -23,8 +15,10 @@
       "title": "Objetivo",
       "blocks": [
         {
-          "type": "paragraph",
-          "text": "33.1.1 Esta Norma Regulamentadora tem como objetivo estabelecer os requisitos para a caracterização dos espaços confinados, os critérios para o gerenciamento de riscos ocupacionais em espaços confinados e as medidas de prevenção, de forma a garantir a segurança e a saúde dos trabalhadores que interagem direta ou indiretamente com estes espaços."
+          "type": "item",
+          "number": "33.1.1",
+          "depth": 2,
+          "text": "Esta Norma Regulamentadora tem como objetivo estabelecer os requisitos para a caracterização dos espaços confinados, os critérios para o gerenciamento de riscos ocupacionais em espaços confinados e as medidas de prevenção, de forma a garantir a segurança e a saúde dos trabalhadores que interagem direta ou indiretamente com estes espaços."
         }
       ]
     },
@@ -106,6 +100,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "item",
           "number": "33.2.2.2",
           "depth": 3,
@@ -147,17 +145,9 @@
           "items": [
             {
               "label": "c",
-              "text": "assegurar que o gerenciamento de riscos ocupacionais contemple as medidas de prevenção _ _"
+              "text": "assegurar que o gerenciamento de riscos ocupacionais contemple as medidas de prevenção para garantir a segurança e a saúde dos trabalhadores que interagem direta ou indiretamente com os espaços confinados;"
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "para garantir a segurança e a saúde dos trabalhadores que interagem direta ou indiretamente com os espaços confinados;"
         },
         {
           "type": "list",
@@ -298,6 +288,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "list",
           "items": [
             {
@@ -362,17 +356,9 @@
           "items": [
             {
               "label": "a",
-              "text": "permitir somente a entrada de trabalhadores autorizados em espaços confinados _ _"
+              "text": "permitir somente a entrada de trabalhadores autorizados em espaços confinados relacionados na PET;"
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "relacionados na PET;"
         },
         {
           "type": "list",
@@ -507,7 +493,7 @@
           "type": "item",
           "number": "33.3.5",
           "depth": 2,
-          "text": "Compete aos trabalhadores autorizados:"
+          "text": "Compete aos trabalhadores autorizados: _ _"
         },
         {
           "type": "list",
@@ -559,14 +545,6 @@
               "text": "participar do exercício de simulado anual de salvamento que contemple os possíveis cenários de acidentes em espaços confinados, conforme previsto no plano de resgate."
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
         }
       ]
     },
@@ -624,7 +602,7 @@
           "type": "list",
           "items": [
             {
-              "label": "a",
+              "label": "d",
               "text": "os perigos existentes nas adjacências do espaço confinado que possam interferir nas condições de segurança do trabalho em espaço confinado; _(Retificada em 20/10/2022)_"
             }
           ]
@@ -633,7 +611,7 @@
           "type": "list",
           "items": [
             {
-              "label": "b",
+              "label": "a",
               "text": "a possibilidade de formação de atmosferas perigosas;"
             }
           ]
@@ -642,7 +620,7 @@
           "type": "list",
           "items": [
             {
-              "label": "c",
+              "label": "b",
               "text": "a necessidade de controle de energias perigosas nos espaços confinados; e"
             }
           ]
@@ -651,7 +629,7 @@
           "type": "list",
           "items": [
             {
-              "label": "d",
+              "label": "c",
               "text": "as demais medidas de prevenção descritas nesta NR."
             }
           ]
@@ -726,6 +704,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "item",
           "number": "33.4.3",
           "depth": 2,
@@ -754,21 +736,13 @@
           "items": [
             {
               "label": "c",
-              "text": "a contratada deve fornecer o inventário de riscos do trabalho em espaço confinado, nos termos do item 1.5.8.4 da NR-01, realizando a identificação dos perigos e a avaliação dos riscos, de acordo com a especificidade do trabalho a ser realizado, conforme subitem"
+              "text": "a contratada deve fornecer o inventário de riscos do trabalho em espaço confinado, nos termos do item 1.5.8.4 da NR-01, realizando a identificação dos perigos e a avaliação dos riscos, de acordo com a especificidade do trabalho a ser realizado, conforme subitem 33.4.1.2 desta NR, nos espaços confinados em que realizará os trabalhos, e promovendo a adequação das medidas de prevenção conforme esta NR."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "33.4.1.2 desta NR, nos espaços confinados em que realizará os trabalhos, e promovendo a adequação das medidas de prevenção conforme esta NR."
+          "text": "**_Obs.:_** _Em virtude da vigência da nova redação do Capítulo 1.5 (GRO) da NR-01, dada pela Portaria MTE 1.419, de_ _27 de agosto de 2024 orienta-se a utilização da referência ao subitem 1.5.8.1.1, até a publicação do ato normativo_ _de correção da alínea “c” do item 33.4.3._"
         },
         {
           "type": "item",
@@ -856,6 +830,10 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "list",
           "items": [
             {
@@ -923,14 +901,6 @@
           "number": "33.5.7",
           "depth": 2,
           "text": "A PET deve ser emitida em meio físico ou digital."
-        },
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
         },
         {
           "type": "item",
@@ -1065,6 +1035,10 @@
           "text": "A PET pode ser prorrogada quando cumprir os seguintes requisitos:"
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "list",
           "items": [
             {
@@ -1131,15 +1105,7 @@
           "type": "item",
           "number": "33.5.12.1.1",
           "depth": 4,
-          "text": "A validade da PET, incluindo as prorrogações, não pode exceder a 24 (vinte e _ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "quatro) horas."
+          "text": "A validade da PET, incluindo as prorrogações, não pode exceder a 24 (vinte e quatro) horas."
         },
         {
           "type": "item",
@@ -1218,7 +1184,7 @@
           "items": [
             {
               "label": "c",
-              "text": "isolamento ou desenergização das fontes de energia do equipamento ou sistema;"
+              "text": "isolamento ou desenergização das fontes de energia do equipamento ou sistema; _ _"
             }
           ]
         },
@@ -1313,14 +1279,6 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
           "type": "item",
           "number": "33.5.14.2",
           "depth": 3,
@@ -1409,9 +1367,13 @@
           "items": [
             {
               "label": "a",
-              "text": "atender o disposto nas normas técnicas nacionais ou, na sua ausência, normas técnicas internacionais aplicáveis;"
+              "text": "atender o disposto nas normas técnicas nacionais ou, na sua ausência, normas técnicas _ _"
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "internacionais aplicáveis;"
         },
         {
           "type": "list",
@@ -1472,14 +1434,6 @@
           "number": "33.5.15.5",
           "depth": 3,
           "text": "O auto-zero ou ajuste de ar limpo e o teste de resposta do equipamento de avaliação, quando utilizados, devem ser realizados diariamente antes do início das avaliações."
-        },
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
         },
         {
           "type": "item",
@@ -1566,6 +1520,10 @@
           "text": "As medidas de prevenção para espaços confinados devem estar contempladas no plano de ação, nos termos do subitem 1.5.5.2 da NR-01."
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "item",
           "number": "33.5.19",
           "depth": 2,
@@ -1593,19 +1551,7 @@
           "type": "item",
           "number": "33.5.20.1",
           "depth": 3,
-          "text": "A organização deve, além do previsto na preparação para emergências estabelecida pela da NR-01, elaborar um Plano de Resgate para espaços confinados, podendo estar"
-        },
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "integrado ao plano de emergência."
+          "text": "A organização deve, além do previsto na preparação para emergências estabelecida pela da NR-01, elaborar um Plano de Resgate para espaços confinados, podendo estar integrado ao plano de emergência."
         },
         {
           "type": "item",
@@ -1741,6 +1687,10 @@
           "text": "O plano de resgate deve ser elaborado pela organização que realiza trabalho em espaço confinado e deve estar articulado com o plano de atendimento de emergência da organização que possui espaço confinado."
         },
         {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
           "type": "item",
           "number": "33.5.21.4",
           "depth": 3,
@@ -1764,14 +1714,6 @@
           "number": "33.6.1",
           "depth": 2,
           "text": "A capacitação dos trabalhadores designados para trabalhos em espaços confinados deve ser feita de acordo com o estabelecido na NR-01."
-        },
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
         },
         {
           "type": "item",
@@ -1878,6 +1820,10 @@
               "text": "prevenção de riscos em espaços confinados mediante projeto."
             }
           ]
+        },
+        {
+          "type": "paragraph",
+          "text": "_ _"
         }
       ]
     },
@@ -1885,16 +1831,7 @@
       "id": "anexo-i-sinalização-obrigatória-para-espaço-confinado",
       "number": "ANEXO I",
       "title": "SINALIZAÇÃO OBRIGATÓRIA PARA ESPAÇO CONFINADO",
-      "blocks": [
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "anexo-ii-modelo-de-pet",
@@ -1902,8 +1839,8 @@
       "title": "MODELO DE PET",
       "blocks": [
         {
-          "type": "table",
-          "markdown": "| **Modelo de caráter informativo para elaboração da PET em Espaço Confinado** |\n| --- |\n| Nome da organização: |\n| Local do espaço confinado: |\n| Espaço confinado nº: |\n| Data e horário da emissão: |\n| Data e horário do término: |\n| Trabalho a ser realizado: |\n| Trabalhadores autorizados: |\n| Vigia: |\n| Equipe de resgate: |\n| Supervisor de Entrada: |"
+          "type": "paragraph",
+          "text": "**Modelo de caráter informativo para elaboração da PET em Espaço Confinado** Nome da organização: Local do espaço confinado: Espaço confinado nº: Data e horário da emissão: Data e horário do término: Trabalho a ser realizado:"
         },
         {
           "type": "paragraph",
@@ -1916,10 +1853,6 @@
         },
         {
           "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
           "text": "_ _"
         },
         {
@@ -1929,19 +1862,24 @@
         },
         {
           "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022**"
-        },
-        {
-          "type": "paragraph",
-          "text": "_(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
           "text": "A entrada deve ser proibida se algum campo não for preenchido ou contiver a marca na coluna “não”."
         },
         {
           "type": "paragraph",
-          "text": "A falta de monitoramento contínuo da atmosfera no interior do espaço confinado, alarme, ordem do vigia ou qualquer situação de risco à segurança dos trabalhadores, implica no abandono imediato da área."
+          "text": "A falta de monitoramento contínuo da atmosfera no interior do espaço confinado, alarme, ordem do vigia ou qualquer situação de risco à segurança dos trabalhadores, implica no"
+        },
+        {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
+          "type": "image",
+          "alt": "Página 14 (tabelas)",
+          "src": "../assets/pages/page-014-table-full.png"
+        },
+        {
+          "type": "paragraph",
+          "text": "abandono imediato da área."
         },
         {
           "type": "paragraph",
@@ -1954,22 +1892,10 @@
       ]
     },
     {
-      "id": "anexo-iii-anexo-iii",
+      "id": "anexo-iii",
       "number": "ANEXO III",
       "title": "ANEXO III",
       "blocks": [
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "table",
-          "markdown": "| Roupa de proteção | S ( ) | N ( ) |\n| --- | --- | --- |\n| Extintores de incêndio | S ( ) | N ( ) |\n| Capacetes, botas, luvas | S ( ) | N ( ) |\n| Equipamentos de proteção respiratória/autônomo ou sistema de ar mandado com cilindro de escape | S ( ) | N ( ) |\n| Cinturão de segurança e linhas de vida para os trabalhadores autorizados | S ( ) | N ( ) |\n| Cinturão de segurança e linhas de vida para a equipe de resgate | S ( ) | N ( ) |\n| Escada | S ( ) | N ( ) |\n| Equipamentos de movimentação vertical/suportes externos | S ( ) | N ( ) |\n| Equipamentos de comunicação eletrônica adequado para trabalho em áreas potencialmente explosivas | S ( ) | N ( ) |\n| Equipamento de proteção respiratória autônomo ou sistema de ar mandado com cilindro de escape para a equipe de resgate | S ( ) | N ( ) |\n| Equipamentos elétricos e eletrônicos adequados para trabalho em áreas potencialmente explosivas | S ( ) | N ( ) |\n| Procedimentos que devem ser completados durante o desenvolvimento dos trabalhos | | |\n| 14. Permissão de trabalhos à quente | S ( ) | N ( ) |\n| Procedimentos de Emergência e Resgate: | | |\n| Telefones e contatos: Ambulância: ________ Bombeiros:________ Segurança: ______ | | |\n| Legenda: N/A - “não se aplica”; N - “não”; S - “sim”. ATENÇÃO: A entrada deve ser proibida se algum campo não for preenchido ou contiver a marca na coluna “não”. A falta de monitoramento contínuo da atmosfera no interior do espaço confinado, alarme, ordem do vigia ou qualquer situação de risco à segurança dos trabalhadores, implica no abandono imediato da área. Qualquer saída de toda a equipe implica a emissão de nova permissão de entrada e trabalho, exceto quanto a PET for prorrogada, atendidos os requisitos do item 33.5.12.1, desta NR. Esta permissão de entrada deverá ficar disponível no local de trabalho até o seu encerramento. Após o trabalho, esta permissão deverá ser arquivada. | | |"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
         {
           "type": "paragraph",
           "text": "**CAPACITAÇÃO: CARGA HORÁRIA, PERIODICIDADE E CONTEÚDO PROGRAMÁTICO**"
@@ -1990,6 +1916,12 @@
       "id": "12-a-carga-horária-da-parte-prática-do-treinamento-inicial-e-periódico-dos-supervisores-de-entrada-vigias-trabalhadores-autorizados-e-equipe-de-emergência-e-salvamento-deve-ser-de-no-mínimo-50-cinquenta-por-cento-da-carga-horária-prevista-no-quadro-1-deste-anexo",
       "number": "1.2",
       "title": "A carga horária da parte prática do treinamento inicial e periódico dos supervisores de entrada, vigias, trabalhadores autorizados e equipe de emergência e salvamento deve ser de, no mínimo, 50% (cinquenta por cento) da carga horária prevista no Quadro 1 deste Anexo.",
+      "blocks": []
+    },
+    {
+      "id": "quadro-1",
+      "number": "",
+      "title": "QUADRO 1",
       "blocks": [
         {
           "type": "paragraph",
@@ -1998,10 +1930,18 @@
       ]
     },
     {
-      "id": "21-o-conteúdo-programático-do-treinamento-inicial-deve-conter-informações-sobre-_retificado-em-20102022_",
+      "id": "21-o-conteúdo-programático-do-treinamento-inicial-para-o-supervisor-de-entrada-deve-conter-informações-sobre",
       "number": "2.1",
-      "title": "O conteúdo programático do treinamento inicial deve conter informações sobre: _(Retificado em 20/10/2022)_",
+      "title": "O conteúdo programático do treinamento inicial para o supervisor de entrada deve conter informações sobre",
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
+          "type": "table",
+          "markdown": "| Capacitação | Treinamento inicial (carga horária) | Treinamento periódico (carga horária/periodicidade) | Treinamento eventual |\n| --- | --- | --- | --- |\n| Supervisor de entrada | 40 horas | 8 horas/anual | Conforme previsto na NR-01 ou quando houver desvios na utilização de equipamentos ou nos procedimentos de entrada nos espaços confinados Conforme previsto na NR-01 ou quando identificados desvios na operação de resgate ou nos simulados |\n| Vigia e trabalhador autorizado | 16 horas | 8 horas/anual | |\n| Equipe de emergência e salvamento | Conforme plano de emergência, 24 horas ou 32 horas, observado o nível profissional do resgatista | Conforme plano de emergência, 24 horas ou 32 horas, observado o nível profissional do resgatista/bianual | |"
+        },
         {
           "type": "list",
           "items": [
@@ -2013,19 +1953,11 @@
         },
         {
           "type": "paragraph",
-          "text": "I. definições; _(Retificado em 20/10/2022)_"
+          "text": "I. definições; II. identificação dos espaços confinados;"
         },
         {
           "type": "paragraph",
-          "text": "II. identificação dos espaços confinados;"
-        },
-        {
-          "type": "paragraph",
-          "text": "III. reconhecimento, avaliação e controle de riscos;"
-        },
-        {
-          "type": "paragraph",
-          "text": "IV. funcionamento de equipamentos utilizados;"
+          "text": "III. reconhecimento, avaliação e controle de riscos; IV. funcionamento de equipamentos utilizados;"
         },
         {
           "type": "paragraph",
@@ -2037,27 +1969,7 @@
         },
         {
           "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "table",
-          "markdown": "| Capacitação | Treinamento inicial (carga horária) | Treinamento periódico (carga horária/periodicidade) | Treinamento eventual |\n| --- | --- | --- | --- |\n| Supervisor de entrada | 40 horas | 8 horas/anual | Conforme previsto na NR-01 ou quando houver desvios na utilização de equipamentos ou nos procedimentos de entrada nos espaços confinados Conforme previsto na NR-01 ou quando identificados desvios na operação de resgate ou nos simulados |\n| Vigia e trabalhador autorizado | 16 horas | 8 horas/anual | |\n| Equipe de emergência e salvamento | Conforme plano de emergência, 24 horas ou 32 horas, observado o nível profissional do resgatista | Conforme plano de emergência, 24 horas ou 32 horas, observado o nível profissional do resgatista/bianual | |"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "VII. conhecimento sobre práticas seguras em espaços confinados;"
-        },
-        {
-          "type": "paragraph",
-          "text": "VIII. legislação de segurança e saúde no trabalho;"
-        },
-        {
-          "type": "paragraph",
-          "text": "XI. Programa de Proteção Respiratória;"
+          "text": "VII. conhecimento sobre práticas seguras em espaços confinados; VIII. legislação de segurança e saúde no trabalho; XI. Programa de Proteção Respiratória;"
         },
         {
           "type": "paragraph",
@@ -2136,7 +2048,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Auto-zero (ou ajuste de ar limpo): recurso dos detectores de gases para que se estabeleça a referência zero para todos os sensores de monitoramento de gases e vapores inflamáveis e contaminantes, além de ajustar o sensor de oxigênio para a concentração normal dessa substância no ar. Deve ser realizado em local com ar limpo, mantendo o botão liga/desliga do equipamento pressionado por determinado período para limpar as leituras e retirar eventual pressão existente no equipamento."
+          "text": "Auto-zero (ou ajuste de ar limpo): recurso dos detectores de gases para que se estabeleça a _ _"
+        },
+        {
+          "type": "paragraph",
+          "text": "referência zero para todos os sensores de monitoramento de gases e vapores inflamáveis e contaminantes, além de ajustar o sensor de oxigênio para a concentração normal dessa substância no ar. Deve ser realizado em local com ar limpo, mantendo o botão liga/desliga do equipamento pressionado por determinado período para limpar as leituras e retirar eventual pressão existente no equipamento."
         },
         {
           "type": "paragraph",
@@ -2145,14 +2061,6 @@
         {
           "type": "paragraph",
           "text": "Avaliações iniciais da atmosfera: conjunto de medições preliminares realizadas na atmosfera do espaço confinado."
-        },
-        {
-          "type": "paragraph",
-          "text": "_ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
         },
         {
           "type": "paragraph",
@@ -2212,7 +2120,15 @@
         },
         {
           "type": "paragraph",
-          "text": "Interferências eletromagnéticas de radiofrequência: recebimento de informações não desejadas que atrapalham o funcionamento do equipamento utilizado para avaliações atmosféricas, podendo causar erros de leitura."
+          "text": "Interferências eletromagnéticas de radiofrequência: recebimento de informações não"
+        },
+        {
+          "type": "paragraph",
+          "text": "_ _"
+        },
+        {
+          "type": "paragraph",
+          "text": "desejadas que atrapalham o funcionamento do equipamento utilizado para avaliações atmosféricas, podendo causar erros de leitura."
         },
         {
           "type": "paragraph",
@@ -2220,7 +2136,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Leitua direta ou instantânea: dispositivo ou equipamento que permite realizar leituras de contaminantes em tempo real."
+          "text": "Leitura direta ou instantânea: dispositivo ou equipamento que permite realizar leituras de contaminantes em tempo real."
         },
         {
           "type": "paragraph",
@@ -2228,15 +2144,7 @@
         },
         {
           "type": "paragraph",
-          "text": "PET: documento contendo o conjunto de medidas de controle visando à entrada e _ _"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entra em vigor no dia **03 de outubro de 2022** _(Portaria MTP n.º 1.690, de 15 de junho de 2022)_"
-        },
-        {
-          "type": "paragraph",
-          "text": "desenvolvimento de trabalho seguro, além de medidas de emergência e resgate em espaços confinados."
+          "text": "PET: documento contendo o conjunto de medidas de controle visando à entrada e desenvolvimento de trabalho seguro, além de medidas de emergência e resgate em espaços confinados."
         },
         {
           "type": "paragraph",

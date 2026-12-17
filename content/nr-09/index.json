@@ -12,18 +12,8 @@
     },
     {
       "level": 1,
-      "text": "**SUMÁRIO**",
-      "id": "sumário"
-    },
-    {
-      "level": 1,
       "text": "9.1 Objetivo",
       "id": "91-objetivo"
-    },
-    {
-      "level": 1,
-      "text": "9.2 Campo de Aplicação",
-      "id": "92-campo-de-aplicação"
     },
     {
       "level": 1,
@@ -42,8 +32,18 @@
     },
     {
       "level": 1,
+      "text": "5. Avaliação Quantitativa da Exposição",
+      "id": "5-avaliação-quantitativa-da-exposição"
+    },
+    {
+      "level": 1,
       "text": "**5. Avaliação Quantitativa da Exposição**",
       "id": "5-avaliação-quantitativa-da-exposição"
+    },
+    {
+      "level": 1,
+      "text": "**~~EXPOSIÇÃO OCUPACIONAL AO BENZENO EM POSTOS REVENDEDORES DE COMBUSTÍVEIS~~**",
+      "id": "exposição-ocupacional-ao-benzeno-em-postos-revendedores-de-combustíveis"
     }
   ]
 }

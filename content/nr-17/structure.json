@@ -8,11 +8,11 @@
       },
       {
         "type": "table",
-        "markdown": "| **Publicação** Portaria MTb n.º3.214, de 08 de junho de 1978 | **D.O.U.** 06/07/78 |\n| --- | --- |\n| **Alterações/Atualizações** | **D.O.U.** |\n| Portaria MTPS n.º3.751, de 23 de novembro de 1990 | 26/11/90 |\n| Portaria SIT n.º08, de 30 de março de 2007 | 02/04/07 |\n| Portaria SIT n.º09, de 30 de março de 2007 | 02/04/07 |\n| Portaria SIT n.º13, de 21 de junho de 2007 | 26/06/07 |\n| Portaria MTb n.º876, de 24 de outubro de 2018 | Rep. 26/10/18 |\n| Portaria MTP n.º423, de 07 de outubro de 2021 | 08/10/21 |\n| Portaria MTP n.º4.219, de 20 de dezembro de 2022 | 22/12/22 |"
+        "markdown": "| **Publicação** | **D.O.U.** |\n| --- | --- |\n| Portaria MTb nº3.214, de 08 de junho de 1978 | 06/07/78 |\n| **Alterações/Atualizações** | **D.O.U.** |\n| Portaria MTPS nº3.751, de 23 de novembro de 1990 | 26/11/90 |\n| Portaria SIT nº08, de 30 de março de 2007 | 02/04/07 |\n| Portaria SIT nº09, de 30 de março de 2007 | 02/04/07 |\n| Portaria SIT nº13, de 21 de junho de 2007 | 26/06/07 |\n| Portaria MTb nº876, de 24 de outubro de 2018 | Rep. 26/10/18 |\n| Portaria MTP nº423, de 07 de outubro de 2021 | 08/10/21 |\n| Portaria MTP nº4.219, de 20 de dezembro de 2022 | 22/12/22 |\n| Portaria MTP nº2.141, de 03 de dezembro de 2026 | 03/12/26 |"
       },
       {
         "type": "paragraph",
-        "text": "_(Redação dada pela Portaria MTP n.º 423 de 07 de outubro de 2021)_ # **SUMÁRIO** 17.1 Objetivo 17.2 Campo de Aplicação 17.3 Avaliação das situações de trabalho 17.4 Organização do trabalho 17.5 Levantamento, transporte e descarga individual de cargas 17.6 Mobiliário dos postos de trabalho 17.7 Trabalho com máquinas, equipamentos e ferramentas manuais **17.8** Condições de conforto no ambiente de trabalho Anexo I - Trabalho dos Operadores de **Checkout** Anexo II - Trabalho em Teleatendimento/ **Telemarketing** # **Sumário** # **Sumário**"
+        "text": "_(Redação dada pela Portaria MTP n.º 423 de 07 de outubro de 2021)_ # **SUMÁRIO** 17.1 Objetivo 17.2 Campo de Aplicação 17.3 Avaliação das situações de trabalho 17.4 Organização do trabalho 17.5 Levantamento, transporte e descarga individual de cargas 17.6 Mobiliário dos postos de trabalho 17.7 Trabalho com máquinas, equipamentos e ferramentas manuais 17.8 Condições de conforto no ambiente de trabalho Anexo I - Trabalho dos Operadores de Checkout Anexo II - Trabalho em Teleatendimento/Telemarketing # **Sumário** # **Sumário**"
       }
     ]
   },
@@ -196,11 +196,7 @@
           "type": "item",
           "number": "17.3.4.1",
           "depth": 3,
-          "text": "As ME ou EPP enquadradas como graus de risco 1 e 2 devem realizar a AET quando"
-        },
-        {
-          "type": "paragraph",
-          "text": "observadas as situações previstas nas alíneas “c” e “d” do item 17.3.2."
+          "text": "As ME ou EPP enquadradas como graus de risco 1 e 2 devem realizar a AET quando observadas as situações previstas nas alíneas “c” e “d” do item 17.3.2."
         },
         {
           "type": "item",
@@ -382,19 +378,15 @@
           "items": [
             {
               "label": "e",
-              "text": "exposição a vibrações, nos termos do Anexo I da Norma Regulamentadora nº 09 - Avaliação e"
+              "text": "exposição a vibrações, nos termos do Anexo I da Norma Regulamentadora nº 09 - Avaliação e - f) Controle das Exposições Ocupacionais a Agentes Físicos, Químicos e Biológicos; ou"
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Controle das Exposições Ocupacionais a Agentes Físicos, Químicos e Biológicos; ou"
         },
         {
           "type": "list",
           "items": [
             {
-              "label": "f",
+              "label": "g",
               "text": "exigência cognitiva que possa comprometer a segurança e saúde do trabalhador."
             }
           ]
@@ -760,7 +752,7 @@
           "items": [
             {
               "label": "b",
-              "text": "sistemas de ajustes e manuseio acessíveis; c) características de pouca ou nenhuma conformação na base do assento;"
+              "text": "sistemas de ajustes e manuseio acessíveis; - c) características de pouca ou nenhuma conformação na base do assento;"
             }
           ]
         },
@@ -926,7 +918,7 @@
           "type": "item",
           "number": "17.8.4.2",
           "depth": 3,
-          "text": "A organização deve adotar medidas de controle da temperatura, da velocidade do ar e da umidade com a finalidade de proporcionar conforto térmico nas situações de trabalho, observando-se o parâmetro de faixa de temperatura do ar entre 18 e 25 °C para ambientes climatizados."
+          "text": "A organização deve adotar medidas de controle da temperatura, da velocidade do ar e da umidade com a finalidade de proporcionar conforto térmico nas situações de trabalho, observandose o parâmetro de faixa de temperatura do ar entre 18 e 25 °C para ambientes climatizados."
         },
         {
           "type": "item",
@@ -961,15 +953,9 @@
       "blocks": []
     },
     {
-      "id": "3-posto-de-trabalho",
+      "id": "3-posto-de-trabalho-4-manipulação-de-mercadorias",
       "number": "3",
-      "title": "Posto de trabalho",
-      "blocks": []
-    },
-    {
-      "id": "4-manipulação-de-mercadorias",
-      "number": "4",
-      "title": "Manipulação de mercadorias",
+      "title": "Posto de trabalho 4. Manipulação de mercadorias",
       "blocks": []
     },
     {
@@ -1008,12 +994,12 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "2.1 Este Anexo aplica-se às organizações que desenvolvam atividade comercial utilizando sistema de autosserviço e checkout, como supermercados, hipermercados e comércio atacadista."
+          "text": "- 2.1 Este Anexo aplica-se às organizações que desenvolvam atividade comercial utilizando sistema de autosserviço e checkout, como supermercados, hipermercados e comércio atacadista."
         }
       ]
     },
     {
-      "id": "3-posto-de-trabalho-2",
+      "id": "3-posto-de-trabalho",
       "number": "3",
       "title": "Posto de trabalho",
       "blocks": [
@@ -1180,7 +1166,7 @@
       ]
     },
     {
-      "id": "4-manipulação-de-mercadorias-2",
+      "id": "4-manipulação-de-mercadorias",
       "number": "4",
       "title": "Manipulação de mercadorias",
       "blocks": [
@@ -1738,11 +1724,7 @@
         },
         {
           "type": "paragraph",
-          "text": "IX - largura de, no mínimo, 40 cm (quarenta centímetros) e, com relação aos encostos, de no mínimo, 30,5 cm (trinta vírgula cinquenta centímetros); e"
-        },
-        {
-          "type": "paragraph",
-          "text": "X - apoio de braços regulável em altura de 20 cm (vinte centímetros) a 25 cm (vinte e cinco centímetros) a partir do assento, sendo que seu comprimento não deve interferir no movimento de aproximação da cadeira em relação à mesa, nem nos movimentos inerentes à execução da tarefa."
+          "text": "IX - largura de, no mínimo, 40 cm (quarenta centímetros) e, com relação aos encostos, de no mínimo, 30,5 cm (trinta vírgula cinquenta centímetros); e X - apoio de braços regulável em altura de 20 cm (vinte centímetros) a 25 cm (vinte e cinco centímetros) a partir do assento, sendo que seu comprimento não deve interferir no movimento de aproximação da cadeira em relação à mesa, nem nos movimentos inerentes à execução da tarefa."
         }
       ]
     },
@@ -1883,11 +1865,23 @@
         },
         {
           "type": "paragraph",
-          "text": "6.3 O tempo de trabalho em efetiva atividade de teleatendimento/telemarketing é de, no máximo, 6 (seis) horas diárias, nele incluídas as pausas, sem prejuízo da remuneração."
+          "text": "6.3 ~~O tempo de trabalho em efetiva atividade de teleatendimento/telemarketing é de, no máximo,~~"
         },
         {
           "type": "paragraph",
-          "text": "6.3.1 A prorrogação do tempo previsto no presente item só será admissível nos termos da legislação, sem prejuízo das pausas previstas neste Anexo, respeitado o limite de 36 (trinta e seis) horas semanais de tempo efetivo em atividade de teleatendimento/telemarketing."
+          "text": "~~6 (seis) horas diárias, nele incluídas as pausas, sem prejuízo da remuneração~~ ."
+        },
+        {
+          "type": "paragraph",
+          "text": "6.3 O tempo de trabalho em efetiva atividade de teleatendimento/telemarketing é de, no máximo, 6 (seis) horas diárias e 30 (trinta) horas semanais, nele incluídas as pausas, sem prejuízo da remuneração. _(Alterado pelo Portaria MTE nº 2.141, de 03 de dezembro de 2026)_"
+        },
+        {
+          "type": "paragraph",
+          "text": "6.3.1 ~~A prorrogação do tempo previsto no presente item só será admissível nos termos da legislação, sem prejuízo das pausas previstas neste Anexo, respeitado o limite de 36 (trinta e seis) horas semanais de tempo efetivo em atividade de teleatendimento/telemarketing~~ ."
+        },
+        {
+          "type": "paragraph",
+          "text": "6.3.1 A prorrogação do tempo previsto no item 6.3 só será admissível nos termos da legislação, sem prejuízo das pausas previstas neste Anexo, respeitado o limite de 30 (trinta) horas semanais de tempo efetivo em atividade de teleatendimento/telemarketing. _(Alterado pelo_ _Portaria MTE nº 2.141, de 03 de dezembro de 2026)_"
         },
         {
           "type": "paragraph",
@@ -1958,11 +1952,7 @@
         },
         {
           "type": "paragraph",
-          "text": "6.5 O tempo necessário para a atualização do conhecimento do operador e para o ajuste do posto"
-        },
-        {
-          "type": "paragraph",
-          "text": "de trabalho é considerado como parte da jornada normal."
+          "text": "6.5 O tempo necessário para a atualização do conhecimento do operador e para o ajuste do posto de trabalho é considerado como parte da jornada normal."
         },
         {
           "type": "paragraph",
@@ -2088,11 +2078,7 @@
         },
         {
           "type": "paragraph",
-          "text": "6.14 Com a finalidade de reduzir o estresse dos operadores, devem ser minimizados os conflitos e ambiguidades de papéis nas tarefas a executar, estabelecendo-se claramente as diretrizes quanto a ordens e instruções de diversos níveis hierárquicos, autonomia para resolução de problemas,"
-        },
-        {
-          "type": "paragraph",
-          "text": "autorização para transferência de chamadas e consultas necessárias a colegas e supervisores."
+          "text": "6.14 Com a finalidade de reduzir o estresse dos operadores, devem ser minimizados os conflitos e ambiguidades de papéis nas tarefas a executar, estabelecendo-se claramente as diretrizes quanto a ordens e instruções de diversos níveis hierárquicos, autonomia para resolução de problemas, autorização para transferência de chamadas e consultas necessárias a colegas e supervisores."
         },
         {
           "type": "paragraph",
@@ -2200,7 +2186,7 @@
           "items": [
             {
               "label": "c",
-              "text": "representantes dos trabalhadores na Comissão Interna de Prevenção de Acidentes e de Assédio - CIPA, quando houver; (alterada pela Portaria MTP nº 4.219, de 20 de dezembro de 2022)"
+              "text": "representantes dos trabalhadores na Comissão Interna de Prevenção de Acidentes e de Assédio - CIPA, quando houver; _(alterada pela Portaria MTP nº 4.219, de 20 de dezembro de 2022)_"
             }
           ]
         },
@@ -2283,16 +2269,7 @@
           "items": [
             {
               "label": "b",
-              "text": "redução do ruído de fundo; e"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "items": [
-            {
-              "label": "c",
-              "text": "estímulo à ingestão frequente de água potável fornecida gratuitamente aos operadores."
+              "text": "redução do ruído de fundo; e c) estímulo à ingestão frequente de água potável fornecida gratuitamente aos operadores."
             }
           ]
         },
@@ -2473,6 +2450,32 @@
         {
           "type": "paragraph",
           "text": "11.1 As organizações que, na data de 02 de abril de 2007, mantinham com seus trabalhadores a contratação de jornada de 6 (seis) horas diárias, nela contemplados e remunerados 15 (quinze) minutos de intervalo para repouso e alimentação, obrigar-se-ão somente à complementação de 5 (cinco) minutos, igualmente remunerados, de maneira a alcançar o total de 20 (vinte) minutos de pausas obrigatórias remuneradas, concedidos na forma dos itens 6.4.1 e 6.4.2."
+        },
+        {
+          "type": "paragraph",
+          "text": "11.2 Convenção ou acordo coletivo de trabalho poderá, na forma do § 2º do art. 7º da Constituição, estabelecer regime compensatório que distribua o tempo de trabalho em efetiva atividade de teleatendimento/telemarketing em jornadas diárias de até 7h12 (sete horas e doze minutos), respeitado o limite de 36 (trinta e seis) horas semanais e assegurados os 2 (dois) dias de repouso semanal, no período de 16 de dezembro de 2026 a 15 de dezembro de 2027, e em jornadas de até 6h48 (seis horas e quarenta e oito minutos), respeitado o limite de 34 (trinta e quatro) horas semanais e assegurados os 2 (dois) dias de repouso semanal, no período de 16 de dezembro de 2027 a 15 de dezembro de 2028. _(inserido pela Portaria MTE 2.141, de 03 de dezembro de 2026)_"
+        },
+        {
+          "type": "paragraph",
+          "text": "11.2.1 Na hipótese do item 11.2, a organização deve: _(inseridos, caput e alíneas, pela Portaria MTE 2.141,_ _de 03 de dezembro de 2026)_"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "label": "a",
+              "text": "revisar a Avaliação Ergonômica Preliminar - AEP e, quando cabível, a Análise Ergonômica do Trabalho-AET, para adequar as pausas e a organização do trabalho ao regime adotado; e"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "label": "b",
+              "text": "incorporar ao Programa de Gerenciamento de Riscos - PGR as medidas decorrentes da revisão prevista na alínea \"a\"."
+            }
+          ]
         }
       ]
     }

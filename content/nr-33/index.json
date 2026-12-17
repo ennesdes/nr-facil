@@ -7,6 +7,11 @@
     },
     {
       "level": 1,
+      "text": "**SUMÁRIO**",
+      "id": "sumário"
+    },
+    {
+      "level": 1,
       "text": "**33.1. Objetivo**",
       "id": "331-objetivo"
     },
@@ -22,21 +27,6 @@
     },
     {
       "level": 1,
-      "text": "**33.3.2** Compete ao responsável técnico:",
-      "id": "3332-compete-ao-responsável-técnico"
-    },
-    {
-      "level": 1,
-      "text": "**33.3.3** Compete ao supervisor de entrada:",
-      "id": "3333-compete-ao-supervisor-de-entrada"
-    },
-    {
-      "level": 1,
-      "text": "**33.3.4** Compete ao vigia:",
-      "id": "3334-compete-ao-vigia"
-    },
-    {
-      "level": 1,
       "text": "**33.4 Gerenciamento de riscos ocupacionais em espaços confinados**",
       "id": "334-gerenciamento-de-riscos-ocupacionais-em-espaços-confinados"
     },
@@ -44,6 +34,16 @@
       "level": 1,
       "text": "**33.5 Medidas de prevenção em espaços confinados**",
       "id": "335-medidas-de-prevenção-em-espaços-confinados"
+    },
+    {
+      "level": 1,
+      "text": "**33.5.16** Ventilação",
+      "id": "33516-ventilação"
+    },
+    {
+      "level": 1,
+      "text": "**33.5.19** Acompanhamento da saúde dos trabalhadores",
+      "id": "33519-acompanhamento-da-saúde-dos-trabalhadores"
     },
     {
       "level": 1,
@@ -64,6 +64,11 @@
       "level": 1,
       "text": "**ANEXO II** MODELO DE PET",
       "id": "anexo-ii-modelo-de-pet"
+    },
+    {
+      "level": 1,
+      "text": "**ANEXO III**",
+      "id": "anexo-iii"
     },
     {
       "level": 1,

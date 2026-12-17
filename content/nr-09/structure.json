@@ -12,7 +12,7 @@
       },
       {
         "type": "paragraph",
-        "text": "_(Redação dada pela Portaria SEPRT nº 6.735, de 10 de março de 2020)_ # **SUMÁRIO**"
+        "text": "_(Redação dada pela Portaria SEPRT nº 6.735, de 10 de março de 2020)_ **SUMÁRIO**"
       }
     ]
   },
@@ -21,13 +21,11 @@
       "id": "91-objetivo",
       "number": "9.1",
       "title": "Objetivo",
-      "blocks": []
-    },
-    {
-      "id": "92-campo-de-aplicação",
-      "number": "9.2",
-      "title": "Campo de Aplicação",
       "blocks": [
+        {
+          "type": "paragraph",
+          "text": "9.2 Campo de Aplicação"
+        },
         {
           "type": "paragraph",
           "text": "9.3 Identificação das Exposições Ocupacionais aos Agentes Físicos, Químicos e Biológicos"
@@ -43,6 +41,18 @@
         {
           "type": "paragraph",
           "text": "9.6 Disposições Transitórias"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anexo I - Vibração"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~Anexo II - Exposição Ocupacional ao Benzeno em Postos Revendedores de Combustíveis - PRC~~ _(Revogado pela Portaria MTP nº 426, de 07 de outubro de 2021)_"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anexo III - Calor"
         }
       ]
     },
@@ -55,12 +65,12 @@
           "type": "item",
           "number": "9.1.1",
           "depth": 2,
-          "text": "Esta Norma Regulamentadora - NR estabelece os requisitos para a avaliação das exposições ocupacionais a agentes físicos, químicos e biológicos quando identificados no Programa de Gerenciamento de Riscos - PGR, previsto na NR-1, e subsidiá-lo quanto às medidas de prevenção para os riscos ocupacionais."
+          "text": "Esta Norma Regulamentadora - NR estabelece os requisitos para a avaliação das exposições ocupacionais a agentes físicos, químicos e biológicos quando identificados no Programa de Gerenciamento de Riscos - PGR, previsto na NR-1, e subsidiá-lo quanto às medidas de prevenção para os riscos ocupacionais. 1"
         }
       ]
     },
     {
-      "id": "92-campo-de-aplicação-2",
+      "id": "92-campo-de-aplicação",
       "number": "9.2",
       "title": "Campo de Aplicação",
       "blocks": [
@@ -68,7 +78,7 @@
           "type": "item",
           "number": "9.2.1",
           "depth": 2,
-          "text": "As medidas de prevenção estabelecidas nesta Norma se aplicam onde houver exposições ocupacionais aos agentes físicos, químicos e biológicos. 1"
+          "text": "As medidas de prevenção estabelecidas nesta Norma se aplicam onde houver exposições ocupacionais aos agentes físicos, químicos e biológicos."
         },
         {
           "type": "item",
@@ -205,7 +215,7 @@
           "type": "item",
           "number": "9.4.2.1",
           "depth": 3,
-          "text": "A avaliação quantitativa deve ser representativa da exposição ocupacional, abrangendo aspectos organizacionais e condições ambientais que envolvam o trabalhador no exercício das suas atividades."
+          "text": "A avaliação quantitativa deve ser representativa da exposição ocupacional, abrangendo aspectos organizacionais e condições ambientais que envolvam o trabalhador no exercício das suas atividades. 2"
         },
         {
           "type": "item",
@@ -217,11 +227,7 @@
           "type": "item",
           "number": "9.4.4",
           "depth": 2,
-          "text": "As avaliações das exposições ocupacionais devem ser registradas pela organização, conforme 2"
-        },
-        {
-          "type": "paragraph",
-          "text": "os aspectos específicos constantes nos Anexos desta NR."
+          "text": "As avaliações das exposições ocupacionais devem ser registradas pela organização, conforme os aspectos específicos constantes nos Anexos desta NR."
         }
       ]
     },
@@ -318,15 +324,18 @@
         },
         {
           "type": "paragraph",
-          "text": "4. Avaliação Preliminar da Exposição"
-        },
+          "text": "4. Avaliação Preliminar da Exposição 3"
+        }
+      ]
+    },
+    {
+      "id": "5-avaliação-quantitativa-da-exposição",
+      "number": "5",
+      "title": "Avaliação Quantitativa da Exposição",
+      "blocks": [
         {
           "type": "paragraph",
-          "text": "5. Avaliação Quantitativa da Exposição"
-        },
-        {
-          "type": "paragraph",
-          "text": "6. Medidas de Prevenção 1. Objetivos** 3"
+          "text": "6. Medidas de Prevenção 1. Objetivos"
         },
         {
           "type": "paragraph",
@@ -397,7 +406,7 @@
           "items": [
             {
               "label": "e",
-              "text": "características da superfície de circulação, cargas transportadas e velocidades de operação, no caso de VCI;"
+              "text": "características da superfície de circulação, cargas transportadas e velocidades de operação, no caso de VCI; 4"
             }
           ]
         },
@@ -424,7 +433,7 @@
           "items": [
             {
               "label": "h",
-              "text": "esforços físicos e aspectos posturais; 4"
+              "text": "esforços físicos e aspectos posturais;"
             }
           ]
         },
@@ -457,7 +466,7 @@
       ]
     },
     {
-      "id": "5-avaliação-quantitativa-da-exposição",
+      "id": "5-avaliação-quantitativa-da-exposição-2",
       "number": "5",
       "title": "Avaliação Quantitativa da Exposição",
       "blocks": [
@@ -495,15 +504,11 @@
         },
         {
           "type": "paragraph",
-          "text": "5.3 Avaliação quantitativa da exposição dos trabalhadores às VCI."
+          "text": "5 5.3 Avaliação quantitativa da exposição dos trabalhadores às VCI."
         },
         {
           "type": "paragraph",
-          "text": "5.3.1 A avaliação da exposição ocupacional à vibração de corpo inteiro deve ser feita utilizando-se sistemas de medição que permitam a determinação da aceleração resultante de exposição"
-        },
-        {
-          "type": "paragraph",
-          "text": "5 normalizada (aren) e do valor da dose de vibração resultante (VDVR), parâmetros representativos da exposição diária do trabalhador."
+          "text": "5.3.1 A avaliação da exposição ocupacional à vibração de corpo inteiro deve ser feita utilizando-se sistemas de medição que permitam a determinação da aceleração resultante de exposição normalizada (aren) e do valor da dose de vibração resultante (VDVR), parâmetros representativos da exposição diária do trabalhador."
         },
         {
           "type": "paragraph",
@@ -592,17 +597,17 @@
           "text": "6.2 As medidas de caráter corretivo devem contemplar, no mínimo, uma das medidas abaixo, obedecida a hierarquia prevista na alínea “g” do subitem 1.4.1 da NR-01:"
         },
         {
+          "type": "paragraph",
+          "text": "6 a) no caso de exposição às VMB, modificação do processo ou da operação de trabalho, podendo envolver: a substituição de ferramentas e acessórios; a reformulação ou a reorganização de bancadas e postos de trabalho; a alteração das rotinas ou dos procedimentos de trabalho; a adequação do tipo de ferramenta, do acessório utilizado e das velocidades operacionais;"
+        },
+        {
           "type": "list",
           "items": [
             {
-              "label": "a",
-              "text": "no caso de exposição às VMB, modificação do processo ou da operação de trabalho, podendo envolver: a substituição de ferramentas e acessórios; a reformulação ou a reorganização de bancadas e postos de trabalho; a alteração das rotinas ou dos procedimentos de trabalho; a adequação do tipo de ferramenta, do acessório utilizado e das velocidades operacionais;"
+              "label": "b",
+              "text": "no caso de exposição às VCI, modificação do processo ou da operação de trabalho, podendo envolver: o reprojeto de plataformas de trabalho; a reformulação, a reorganização ou a alteração das rotinas ou dos procedimentos e organização do trabalho; a adequação de veículos utilizados, especialmente pela adoção de assentos antivibratórios; a melhoria das condições e das características dos pisos e pavimentos utilizados para circulação das máquinas e dos veículos;"
             }
           ]
-        },
-        {
-          "type": "paragraph",
-          "text": "6 b) no caso de exposição às VCI, modificação do processo ou da operação de trabalho, podendo envolver: o reprojeto de plataformas de trabalho; a reformulação, a reorganização ou a alteração das rotinas ou dos procedimentos e organização do trabalho; a adequação de veículos utilizados, especialmente pela adoção de assentos antivibratórios; a melhoria das condições e das características dos pisos e pavimentos utilizados para circulação das máquinas e dos veículos;"
         },
         {
           "type": "list",
@@ -624,7 +629,639 @@
         },
         {
           "type": "paragraph",
-          "text": "6.2.1 As medidas de caráter corretivo mencionadas não excluem outras medidas que possam ser consideradas necessárias ou recomendáveis em função das particularidades de cada condição de trabalho. ANEXO III da NR-09 CALOR"
+          "text": "6.2.1 As medidas de caráter corretivo mencionadas não excluem outras medidas que possam ser consideradas necessárias ou recomendáveis em função das particularidades de cada condição de trabalho. ANEXO II da NR-09"
+        },
+        {
+          "type": "paragraph",
+          "text": "**~~EXPOSIÇÃO OCUPACIONAL AO BENZENO EM POSTOS REVENDEDORES DE COMBUSTÍVEIS~~**"
+        },
+        {
+          "type": "paragraph",
+          "text": "_(Revogado pela Portaria MTP nº 426, de 07 de outubro de 2021)_"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~Sumário:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~1. Objetivo e Campo de Aplicação 2. Responsabilidades 3. Dos Direitos dos Trabalhadores~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~4. Da Comissão Interna de Prevenção de Acidentes - CIPA~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5. Da Capacitação dos Trabalhadores~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6. Do Programa de Controle Médico de Saúde Ocupacional - PCMSO~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~7. Da Avaliação Ambiental~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~8. Procedimentos Operacionais~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9. Atividades Operacionais~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~10. Ambientes de Trabalho Anexos~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~11. Uniformes 12. Equipamentos de Proteção Individual - EPI~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~13. Sinalização referente ao Benzeno~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~14. Controle Coletivo de Exposição durante o abastecimento~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~1. Objetivo e Campo de Aplicação~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~1.1 Este anexo estabelece os requisitos mínimos de segurança e saúde no trabalho para as atividades~~ ~~com exposição ocupacional ao benzeno em Postos Revendedores de Combustíveis - PRC contendo essa substância. Estes requisitos devem complementar as exigências e orientações já previstas na legislação de Segurança e Saúde no Trabalho - SST em vigor no Brasil.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~1.1.1 Para fins deste anexo, consideram-se Postos Revendedores de Combustíveis - PRC contendo~~ ~~benzeno o estabelecimento localizado em terra firme que revende, a varejo, combustíveis~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "7 ~~automotivos e abastece tanque de consumo dos veículos automotores terrestres ou em embalagens certificadas pelo INMETRO.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2. Responsabilidades~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1 Cabe ao empregador~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.1 Cumprir e fazer cumprir o presente anexo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.2 Só permitir a contratação de serviços de outras empresas desde que faça constar no contrato~~ ~~a obrigatoriedade do cumprimento das medidas de SST previstas neste anexo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.2.1 Os PRC devem adequar os contratos de prestação de serviços vigentes às disposições desta~~ ~~norma.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.3 Interromper todo e qualquer tipo de atividade que exponha os trabalhadores a condições de~~ ~~risco grave e iminente para a sua segurança ou saúde.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.4 Fornecer às empresas contratadas as informações sobre os riscos potenciais e às medidas~~ ~~preventivas de exposição ao benzeno, na área da instalação em que desenvolvem suas atividades.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.5 Prestar as informações que se fizerem necessárias, quando solicitadas formalmente pelos~~ ~~órgãos fiscalizadores competentes com relação às disposições objeto deste anexo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.6 Informar os trabalhadores sobre os riscos potenciais de exposição ao benzeno que possam~~ ~~afetar sua segurança e saúde, bem como as medidas preventivas necessárias.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.7 Manter as Fichas com Dados de Segurança de Produto Químico dos combustíveis à disposição~~ ~~dos trabalhadores, em local de fácil acesso para consulta.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.1.8 Dar conhecimento sobre os procedimentos operacionais aos trabalhadores com o objetivo de~~ ~~informar sobre os riscos da exposição ao benzeno e as medidas de prevenção necessárias.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.2 Cabe aos trabalhadores~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.2.1 Zelar pela sua segurança e saúde ou de terceiros que possam ser afetados pela exposição ao~~ ~~benzeno.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.2.2 Comunicar imediatamente ao seu superior hierárquico as situações que considerem~~ ~~representar risco grave e iminente para sua segurança e saúde ou para a de terceiros.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.2.3 Não utilizar flanela, estopa e tecidos similares para a contenção de respingos e~~ ~~extravasamentos, conforme previsto no item 9.7 deste anexo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~2.2.4 Usar os Equipamentos de Proteção Individual - EPI apenas para a finalidade a que se destinam,~~ ~~responsabilizando-se pela sua guarda e conservação, devendo comunicar ao empregador qualquer alteração que o torne impróprio para o uso, bem como cumprir as determinações do empregador sobre o uso adequado.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~3. Dos Direitos dos Trabalhadores~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~3.1 São direitos dos trabalhadores, além do previsto na legislação vigente~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~3.1.1 Serem informados sobre os riscos potenciais de exposição ao benzeno que possam afetar sua~~ ~~segurança e saúde, bem como as medidas preventivas necessárias.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~3.1.2 Quando o trabalhador tiver convicção, fundamentada em sua capacitação e experiência, de~~ ~~que exista risco grave e iminente para a sua segurança e saúde ou para a de terceiros, deve~~ 8"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~suspender a tarefa e informar imediatamente ao seu superior hierárquico para que sejam tomadas todas as medidas de correção adequadas. Após avaliar a situação e se constatar a existência da condição de risco grave e iminente, o superior hierárquico manterá a suspensão da tarefa, até que venha a ser normalizada a referida situação.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~4. Da Comissão Interna de Prevenção de Acidentes - CIPA~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~4.1 Aplicam-se aos PRC as disposições da NR-5.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~4.1.1 O conteúdo do treinamento referente ao item 5.33 da NR-5, dado aos membros da CIPA ou~~ ~~designado, nos PRC que operem com combustíveis líquidos contendo benzeno, deve enfatizar informações sobre os riscos da exposição ocupacional a essa substância, assim como as medidas preventivas, observando o conteúdo do item 5.1.1 deste anexo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5. Da Capacitação dos Trabalhadores~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5.1 Os trabalhadores que exerçam suas atividades com risco de exposição ocupacional ao benzeno~~ ~~devem receber capacitação com carga horária mínima de 4 (quatro) horas.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5.1.1 O conteúdo da capacitação a que se refere o item 5.1 deve contemplar os seguintes temas:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~a) riscos de exposição ao benzeno e vias de absorção;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~b) conceitos básicos sobre monitoramento ambiental, biológico e de saúde;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~c) sinais e sintomas de intoxicação ocupacional por benzeno;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~d) medidas de prevenção; e) procedimentos de emergência;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~e) caracterização básica das instalações, atividades de risco e pontos de possíveis emissões de~~ ~~benzeno;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~f) dispositivos legais sobre o benzeno.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5.1.1.1 A capacitação referida no item 5.1 deve enfatizar a identificação das situações de risco de exposição ao benzeno e as medidas de prevenção nas atividades de maior risco abaixo elencadas:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~a) conferência do produto no caminhão-tanque no ato do descarregamento;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~b) coleta de amostras no caminhão-tanque com amostrador específico;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~c) medição volumétrica de tanque subterrâneo com régua;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~d) estacionamento do caminhão, aterramento e conexão via mangotes aos tanques subterrâneos;~~ ~~e) descarregamento de combustíveis para os tanques subterrâneos;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~e) desconexão dos mangotes e retirada do conteúdo residual;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~f) abastecimento de combustível para veículos;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~g) abastecimento de combustíveis em recipientes certificados;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~h) análises físico-químicas para o controle de qualidade dos produtos comercializados;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~i) limpeza de válvulas, bombas e seus compartimentos de contenção de vazamentos;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~j) esgotamento e limpeza de caixas separadoras;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~k) limpeza de caixas de passagem e canaletas; l) aferição de bombas de abastecimento;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~m) manutenção operacional de bombas;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~n) manutenção e reforma do sistema de abastecimento subterrâneo de combustível (SASC);~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~o) outras operações e atividades passíveis de exposição ao benzeno.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5.2 A capacitação referida no item 5.1 deve ser renovada com a periodicidade de 2 (dois) anos.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~5.3 A capacitação referida no item 5.1 poderá ser realizada na modalidade de ensino a distância,~~ ~~desde que haja previsão em acordo ou convenção coletiva.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6. Do Programa de Controle Médico de Saúde Ocupacional - PCMSO~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.1 Aplicam-se aos PRC as disposições da NR-7 e adicionalmente o que se segue.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.2 Os trabalhadores que exerçam suas atividades com risco de exposição ocupacional ao benzeno~~ ~~devem realizar, com frequência mínima semestral, hemograma completo com contagem de plaquetas e reticulócitos, independentemente de outros exames previstos no PCMSO.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.2.1 Os casos de dispensa de aplicação dos exames previstos no item 6.2 devem ser justificados~~ ~~tecnicamente nos PPRA e PCMSO dos PRC.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.3 Os resultados dos hemogramas devem ser organizados sob a forma de séries históricas, de fácil~~ ~~compreensão, com vistas a facilitar a detecção precoce de alterações hematológicas.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.4 As séries históricas dos hemogramas devem ficar em poder do Médico Coordenador do PCMSO.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.5 Ao término de seus serviços, o Médico Coordenador do PCMSO, responsável pela guarda das~~ ~~séries históricas, deve repassá-las ao médico que o sucederá na função.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.6 Os resultados dos hemogramas semestrais e a série histórica atualizada devem ser entregues aos~~ ~~trabalhadores, mediante recibo, em no máximo 30 dias após a emissão dos resultados.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.7 Ao final do contrato de trabalho, a série histórica dos hemogramas deve ser entregue ao~~ ~~trabalhador.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~6.8 Aplicam-se aos trabalhadores dos PRC as disposições da Portaria n.° 776, de 28/04/2004, do~~ ~~Ministério da Saúde, e suas eventuais atualizações, especialmente, no que tange aos critérios de interpretação da série histórica dos hemogramas.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~7. Da Avaliação Ambiental~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~7.1 Aplicam-se aos PRC as disposições da NR-9 e adicionalmente o que se segue.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~7.2 O documento base do PPRA, referido no item 9.2.2 da NR-9, deve conter o reconhecimento de~~ ~~todas as atividades, setores, áreas, operações, procedimentos e equipamentos onde possa haver exposição dos trabalhadores a combustíveis líquidos contendo benzeno, seja pela via respiratória, seja pela via cutânea, incluindo as atividades relacionadas no subitem 5.1.1.1 deste anexo, no que couber.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~7.2.1 As informações a serem levantadas na fase de reconhecimento devem incluir os~~ ~~procedimentos de operação normal, os de manutenção e os de situações de emergência.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~8. Procedimentos Operacionais~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~8.1 Os PRC devem possuir procedimentos operacionais, com o objetivo de informar sobre os riscos~~ ~~da exposição ao benzeno e as medidas de prevenção necessárias, para as atividades que se seguem:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "10 ~~a) abastecimento de veículos com combustíveis líquidos contendo benzeno;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~b) limpeza e manutenção operacional de:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- reservatório de contenção para tanques (sump de tanque);~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- reservatório de contenção para bombas (sump de bombas);~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~canaletas de drenagem; - tanques e tubulações;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~caixa separadora de água-óleo (SAO);~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~caixas de passagem para sistemas eletroeletrônicos;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- aferição de bombas.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~c) de emergência em casos de extravazamento de combustíveis líquidos contendo benzeno,~~ ~~atingindo pisos, vestimentas dos trabalhadores e o corpo dos trabalhadores, especialmente os olhos;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~d) medição de tanques com régua e aferição de bombas de combustível líquido contendo benzeno;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~e) recebimento de combustíveis líquidos contendo benzeno, contemplando minimamente:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- identificação e qualificação do profissional responsável pela operação;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- isolamento da área e aterramento;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- cuidados durante a abertura do tanque;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- equipamentos de proteção coletiva e individual;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- coleta, análise e armazenamento de amostras;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~- descarregamento.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~f) manuseio, acondicionamento e descarte de líquidos e resíduos sólidos contaminados com~~ ~~derivados de petróleo contendo benzeno.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~8.2 Os PRC devem exigir das empresas contratadas para prestação de serviços de manutenção~~ ~~técnica a apresentação dos procedimentos operacionais, que informem os riscos da exposição ao benzeno e as medidas de prevenção necessárias, para as atividades que se seguem:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~a) troca de tanques e linhas;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~b) manutenção preventiva e corretiva de equipamentos;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~c) sistema de captação e recuperação de vapores;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~d) teste de estanqueidade; e) investigação para análise de risco de contaminação de solo;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~e) remediações de solo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~8.3 Os procedimentos citados nos itens 8.1 e 8.2 devem ser mantidos, por escrito, no local de trabalho, à disposição da fiscalização e para consulta dos trabalhadores.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~8.4 Os conteúdos dos procedimentos citados nos itens 8.1 e 8.2 podem ser incluídos no documento~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~sobre os procedimentos operacionais exigidos pelo item 20.7.1 da NR-20.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9. Atividades Operacionais~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.1 Os PRC que entrarem em operação após a vigência deste item devem possuir sistema eletrônico~~ ~~de medição de estoque.~~ 11"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.2 Os PRC em operação e que já possuem tanques de armazenamento com viabilidade técnica para~~ ~~instalação de sistemas de medição eletrônica devem instalar o sistema eletrônico de medição de estoque.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.2.1 Os tanques de armazenamento com viabilidade técnica para a instalação de sistemas de~~ ~~medição eletrônica são aqueles que possuem boca de visita e que já realizaram obras para adequação ambiental. 9.2.2 Os PRC não enquadrados nos itens 9.1 e 9.2 devem adotar o sistema eletrônico de medição de estoque quando da reforma com troca dos tanques de armazenamento.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.3 A medição de tanques com régua é admitida nas seguintes situações:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~a) para aferição do sistema eletrônico;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~b) em situações em que a medição eletrônica não puder ser realizada por pane temporária do~~ ~~sistema;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~c) para a verificação da necessidade de drenagem dos tanques;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~d) para fins de testes de estanqueidade.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.3.1 Nas situações em que a medição de tanques tiver que ser realizada com o uso de régua, é~~ ~~obrigatória a utilização dos EPIs referidos no item 12 deste anexo.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.4 Todas as bombas de abastecimento de combustíveis líquidos contendo benzeno devem estar~~ ~~equipadas com bicos automáticos.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.5 Ficam vedadas nos PRC as seguintes atividades envolvendo combustíveis líquidos contendo~~ ~~benzeno:~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~a) transferência de combustível líquido contendo benzeno de veículo a veículo automotor ou de quaisquer recipientes para veículo automotor com uso de mangueira por sucção oral;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~b) transferência de combustível líquido contendo benzeno entre tanques de armazenamento por~~ ~~qualquer meio, salvo em situações de emergência após a adoção das medidas de prevenção necessárias e com equipamentos intrinsecamente seguros e apropriados para áreas classificadas;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~c) armazenamento de amostras coletadas de combustíveis líquidos contendo benzeno em áreas ou~~ ~~recintos fechados onde haja a presença regular de trabalhadores em quaisquer atividades;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~d) enchimento de tanques veiculares após o desarme do sistema automático, referido no item 9.4,~~ ~~exceto quando ocorrer o desligamento precoce do bico, em função de características do tanque do veículo;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~e) comercialização de combustíveis líquidos contendo benzeno em recipientes que não sejam~~ ~~certificados para o seu armazenamento;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~f) qualquer tipo de acesso pessoal ao interior de tanques do caminhão ou de tubulações por onde~~ ~~tenham circulado combustíveis líquidos contendo benzeno;~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "- ~~g) abastecimento com a utilização de bicos que não disponham de sistema de desarme automático.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.6 Para a contenção de respingos e extravasamentos de combustíveis líquidos contendo benzeno durante o abastecimento e outras atividades com essa possibilidade, só podem ser utilizados materiais que tenham sido projetados para esta finalidade.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "12 ~~9.7 Cabe ao empregador proibir a utilização de flanela, estopa e tecidos similares para a contenção~~ ~~de respingos e extravasamentos nas atividades referidas no item 9.6.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.8 Para a limpeza de superfícies contaminadas com combustíveis líquidos contendo benzeno, será~~ ~~admitido apenas o uso de tolhas de papel absorvente, desde que o trabalhador esteja utilizando luvas impermeáveis apropriadas. 9.8.1 O material referido no item 9.8 só pode ser utilizado uma única vez, devendo, a seguir, ser acondicionado para posterior descarte em recipiente apropriado para esta finalidade, que deve estar disponível próximo à área de operação.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.9 As análises físico-químicas de combustíveis líquidos contendo benzeno devem ser realizadas em~~ ~~local ventilado e afastado das outras áreas de trabalho, do local de tomada de refeições e de vestiários.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~9.9.1 As análises em ambientes fechados devem ser realizadas sob sistema de exaustão localizada~~ ~~ou em capela com exaustão.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~10. Ambientes de Trabalho Anexos~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~10.1 Os PRC devem dispor de área exclusiva para armazenamento de amostras coletadas de~~ ~~combustíveis líquidos contendo benzeno, dotada de ventilação e temperatura adequadas e afastada de outras áreas de trabalho, dos locais de tomada de refeições e de vestiários.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~10.2 Os PRC devem adotar medidas para garantir a qualidade do ar em seus ambientes internos~~ ~~anexos às áreas de abastecimentos, de descarregamento e de respiros de tanques de combustíveis líquidos contendo benzeno, como escritórios, lojas de conveniência e outros.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~10.2.1 Os sistemas de climatização que captam ar do ambiente externo ou outro de igual eficiência~~ ~~devem ser instalados de forma a evitar a contaminação dos ambientes internos por vapores de combustíveis líquidos contendo benzeno provenientes daquelas áreas.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~11. Uniforme~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~11.1 Aplicam-se aos PRC as disposições da NR-24, especialmente, no que se refere à separação entre~~ ~~o uniforme e aquelas vestimentas de uso comum.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~11.2 Aos trabalhadores de PRC com atividades que impliquem em exposição ocupacional ao~~ ~~benzeno, serão fornecidos, gratuitamente, pelo empregador, uniforme e calçados de trabalho adequados aos riscos.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~11.3 A higienização dos uniformes será feita pelo empregador com frequência mínima semanal.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~11.4 O empregador deverá manter à disposição, nos PRC, um conjunto extra de uniforme, para pelo~~ ~~menos 1/3 (um terço) do efetivo dos trabalhadores em atividade expostos a combustíveis líquidos contendo benzeno, a ser disponibilizado em situações nas quais seu uniforme venha a ser contaminado por tais produtos.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12. Equipamentos de Proteção Individual (EPI)~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12.1 Aplicam-se aos PRC as disposições da NR-6, da Instrução Normativa n° 1, de 11 de abril de 1994,~~ ~~e adicionalmente o que se segue.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12.1.1 Os trabalhadores que realizem, direta ou indiretamente, as atividades críticas listadas no~~ ~~subitem 5.1.1.1, exceto as alíneas “d”, “g” e “h”, e, inclusive, no caso de atividade de descarga selada, alínea “e”, devem utilizar equipamento de proteção respiratória de face inteira, com filtro para~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "13 ~~vapores orgânicos e fator de proteção não inferior a 100, assim como, equipamentos de proteção para a pele.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12.1.1.1 Quando o sistema de exaustão previsto no item 9.9.1 estiver sob manutenção, deve ser~~ ~~utilizado o equipamento de proteção respiratória de forma provisória, atendendo à especificação do item 12.1.1.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12.1.1.2 O empregador pode optar por outro equipamento de proteção respiratória, mais~~ ~~apropriado às características do processo de trabalho do PRC do que aquele sugerido no item 12.1.1, desde que a mudança represente uma proteção maior para o trabalhador.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12.1.1.3 A substituição periódica dos filtros das máscaras é obrigatória e deve obedecer às~~ ~~orientações do fabricante e da IN nº 01/94 do MTE.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~12.2 Os trabalhadores que realizem a atividade de abastecimento de veículos, citada nas alíneas “g”~~ ~~e “h” do item 5.1.1.1, em função das características inerentes à própria atividade, estão dispensados do uso de equipamento de proteção respiratória.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~13. Sinalização referente ao Benzeno~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~13.1 Os PRC devem manter sinalização, em local visível, na altura das bombas de abastecimento de~~ ~~combustíveis líquidos contendo benzeno, indicando os riscos dessa substância, nas dimensões de 20 x 14 cm com os dizeres: “A GASOLINA CONTÉM BENZENO, SUBSTÂNCIA CANCERÍGENA. RISCO À SAÚDE.”~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~4. Controle Coletivo de Exposição durante o abastecimento~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~14.1 Os PRC devem instalar sistema de recuperação de vapores.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~14.2 Para fins do presente anexo, considera-se como sistema de recuperação de vapores um sistema~~ ~~de captação de vapores, instalado nos bicos de abastecimento das bombas de combustíveis líquidos contendo benzeno, que direcione esses vapores para o tanque de combustível do próprio PRC ou para um equipamento de tratamento de vapores.~~"
+        },
+        {
+          "type": "paragraph",
+          "text": "~~14.3 Os PRC novos, aprovados e construídos após três anos da publicação deste anexo, devem ter~~ ~~instalado o sistema previsto no item 14.1.~~ ANEXO III da NR-09 CALOR"
         },
         {
           "type": "paragraph",
@@ -656,7 +1293,7 @@
         },
         {
           "type": "paragraph",
-          "text": "1.1 Estabelecer os requisitos para a avaliação da exposição ocupacional ao agente físico calor, quando identificado no Programa de Gerenciamento de Riscos - PGR, previsto na NR-01, e subsidiálo quanto às medidas de prevenção. 2. Campo de Aplicação"
+          "text": "14 1.1 Estabelecer os requisitos para a avaliação da exposição ocupacional ao agente físico calor, quando identificado no Programa de Gerenciamento de Riscos - PGR, previsto na NR-01, e subsidiálo quanto às medidas de prevenção. 2. Campo de Aplicação"
         },
         {
           "type": "paragraph",
@@ -680,8 +1317,13 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "7 b) distúrbios relacionados ao calor, com exemplos de seus sinais e sintomas, tratamentos, entre outros;"
+          "type": "list",
+          "items": [
+            {
+              "label": "b",
+              "text": "distúrbios relacionados ao calor, com exemplos de seus sinais e sintomas, tratamentos, entre outros;"
+            }
+          ]
         },
         {
           "type": "list",
@@ -786,7 +1428,7 @@
           "items": [
             {
               "label": "g",
-              "text": "os possíveis lesões ou agravos à saúde relacionados aos perigos identificados, disponíveis na literatura técnica;"
+              "text": "os possíveis lesões ou agravos à saúde relacionados aos perigos identificados, disponíveis na literatura técnica; 15"
             }
           ]
         },
@@ -841,7 +1483,7 @@
         },
         {
           "type": "paragraph",
-          "text": "3.2.1.1 Se as informações obtidas na avaliação preliminar não forem suficientes para permitir a tomada de decisão quanto à necessidade de implementação de medidas de prevenção, deve-se proceder à avaliação quantitativa para: 8"
+          "text": "3.2.1.1 Se as informações obtidas na avaliação preliminar não forem suficientes para permitir a tomada de decisão quanto à necessidade de implementação de medidas de prevenção, deve-se proceder à avaliação quantitativa para:"
         },
         {
           "type": "list",
@@ -924,11 +1566,7 @@
         },
         {
           "type": "paragraph",
-          "text": "3.3.2 Para atividades em ambientes externos sem fontes artificiais de calor, alternativamente ao previsto nas alíneas “b”, “c”, e “d” do subitem 3.3, poderá ser utilizada ferramenta da Fundacentro, para estimativa do IBUTG, se disponível. 4. Medidas de prevenção"
-        },
-        {
-          "type": "paragraph",
-          "text": "4.1 Medidas preventivas"
+          "text": "3.3.2 Para atividades em ambientes externos sem fontes artificiais de calor, alternativamente ao previsto nas alíneas “b”, “c”, e “d” do subitem 3.3, poderá ser utilizada ferramenta da Fundacentro, para estimativa do IBUTG, se disponível. 16 4. Medidas de prevenção 4.1 Medidas preventivas"
         },
         {
           "type": "paragraph",
@@ -954,7 +1592,7 @@
         },
         {
           "type": "paragraph",
-          "text": "4.1.2 Para os ambientes fechados ou com fontes artificiais de calor, além do subitem 4.1.1, o empregador deve fornecer vestimentas de trabalho adaptadas ao tipo de exposição e à natureza da atividade. 9"
+          "text": "4.1.2 Para os ambientes fechados ou com fontes artificiais de calor, além do subitem 4.1.1, o empregador deve fornecer vestimentas de trabalho adaptadas ao tipo de exposição e à natureza da atividade."
         },
         {
           "type": "paragraph",
@@ -1046,7 +1684,7 @@
         },
         {
           "type": "paragraph",
-          "text": "4.2.3 O Programa de Controle Médico de Saúde Ocupacional - PCMSO, previsto na Norma Regulamentadora nº 07, deve prever procedimentos e avaliações médicas considerando a necessidade de exames complementares e monitoramento fisiológico quando ultrapassados os limites de exposição previstos no Quadro 2 deste anexo e caracterizado risco de sobrecarga térmica e fisiológica dos trabalhadores expostos ao calor."
+          "text": "17 4.2.3 O Programa de Controle Médico de Saúde Ocupacional - PCMSO, previsto na Norma Regulamentadora nº 07, deve prever procedimentos e avaliações médicas considerando a necessidade de exames complementares e monitoramento fisiológico quando ultrapassados os limites de exposição previstos no Quadro 2 deste anexo e caracterizado risco de sobrecarga térmica e fisiológica dos trabalhadores expostos ao calor."
         },
         {
           "type": "paragraph",
@@ -1076,11 +1714,20 @@
         },
         {
           "type": "paragraph",
-          "text": "10 5.2 Quando houver a necessidade de elaboração de plano de aclimatização dos trabalhadores, devem ser considerados os parâmetros previstos na NHO 06 da Fundacentro ou outras referências técnicas emitidas por organização competente. 6. Procedimentos de emergência"
+          "text": "5.2 Quando houver a necessidade de elaboração de plano de aclimatização dos trabalhadores, devem ser considerados os parâmetros previstos na NHO 06 da Fundacentro ou outras referências técnicas emitidas por organização competente. 6. Procedimentos de emergência"
         },
         {
           "type": "paragraph",
-          "text": "6.1 A organização deve possuir procedimento de emergência específico para o calor, contemplando: a) meios e recursos necessários para o primeiro atendimento ou encaminhamento do trabalhador para atendimento; e"
+          "text": "6.1 A organização deve possuir procedimento de emergência específico para o calor, contemplando:"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "label": "a",
+              "text": "meios e recursos necessários para o primeiro atendimento ou encaminhamento do trabalhador para atendimento; e"
+            }
+          ]
         },
         {
           "type": "list",
@@ -1093,42 +1740,38 @@
         },
         {
           "type": "paragraph",
-          "text": "Quadro 1 - Nível de Ação para Trabalhadores Aclimatizados e Limite de Exposição Ocupacional para trabalhadores não aclimatizados _(Alterado pela Portaria MTE nº 105, de 29 de janeiro de 2026)_ 11"
+          "text": "Quadro 1 - Nível de Ação para Trabalhadores Aclimatizados e Limite de Exposição Ocupacional para trabalhadores não aclimatizados _(Alterado pela Portaria MTE nº 105, de 29 de janeiro de 2026)_ 18"
         },
         {
           "type": "image",
-          "alt": "Página 11 (tabelas)",
-          "src": "../assets/pages/page-011-table-full.png"
+          "alt": "Página 18 (tabelas)",
+          "src": "../assets/pages/page-018-table-full.png"
         },
         {
           "type": "paragraph",
-          "text": "Quadro 2 - Limite de exposição ocupacional ao calor para trabalhadores aclimatizados 12"
+          "text": "Quadro 2 - Limite de exposição ocupacional ao calor para trabalhadores aclimatizados 19"
         },
         {
           "type": "image",
-          "alt": "Página 12 (tabelas)",
-          "src": "../assets/pages/page-012-table-full.png"
+          "alt": "Página 19 (tabelas)",
+          "src": "../assets/pages/page-019-table-full.png"
         },
         {
           "type": "paragraph",
-          "text": "Nota 1: Os limites estabelecidos são válidos apenas para trabalhadores com uso de vestimentas que não incrementem ajuste de IBUTG médio, conforme correções previstas no Quadro 4 deste anexo."
+          "text": "Nota 1: Os limites estabelecidos são válidos apenas para trabalhadores com uso de vestimentas que não incrementem ajuste de IBUTG médio, conforme correções previstas no Quadro 4 deste anexo. Nota 2: Os limites são válidos para trabalhadores com aptidão para o trabalho, conforme avaliação médica prevista na NR-07."
         },
         {
           "type": "paragraph",
-          "text": "Nota 2: Os limites são válidos para trabalhadores com aptidão para o trabalho, conforme avaliação médica prevista na NR-07."
+          "text": "Quadro 3 - Taxa metabólica por tipo de atividade 20"
         },
         {
           "type": "paragraph",
-          "text": "Quadro 3 - Taxa metabólica por tipo de atividade 13"
-        },
-        {
-          "type": "paragraph",
-          "text": "![Página 13 (tabelas)](../assets/pages/page-013-table-full.png) 14"
+          "text": "![Página 20 (tabelas)](../assets/pages/page-020-table-full.png) 21"
         },
         {
           "type": "image",
-          "alt": "Página 14 (tabelas)",
-          "src": "../assets/pages/page-014-table-full.png"
+          "alt": "Página 21 (tabelas)",
+          "src": "../assets/pages/page-021-table-full.png"
         },
         {
           "type": "paragraph",
@@ -1140,8 +1783,8 @@
         },
         {
           "type": "image",
-          "alt": "Página 15 (tabelas)",
-          "src": "../assets/pages/page-015-table-full.png"
+          "alt": "Página 22 (tabelas)",
+          "src": "../assets/pages/page-022-table-full.png"
         }
       ]
     }
