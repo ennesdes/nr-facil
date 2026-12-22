@@ -102,28 +102,33 @@
     },
     {
       "level": 1,
-      "text": "1. Objetivo",
+      "text": "**1.** Objetivo",
       "id": "1-objetivo"
     },
     {
       "level": 1,
-      "text": "2. Campo de aplicação",
+      "text": "**2.** Campo de aplicação",
       "id": "2-campo-de-aplicação"
     },
     {
       "level": 1,
-      "text": "4.2 Riscos Elétricos",
+      "text": "**4.2** Riscos Elétricos",
       "id": "42-riscos-elétricos"
     },
     {
       "level": 1,
-      "text": "4.3 Conforto Térmico",
+      "text": "**4.3** Conforto Térmico",
       "id": "43-conforto-térmico"
     },
     {
       "level": 1,
-      "text": "5. Demais Disposições",
-      "id": "5-demais-disposições"
+      "text": "**4.4** Escoamento de água",
+      "id": "44-escoamento-de-água"
+    },
+    {
+      "level": 1,
+      "text": "**4.5** Métodos de Acesso",
+      "id": "45-métodos-de-acesso"
     }
   ]
 }
